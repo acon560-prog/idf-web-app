@@ -62,7 +62,7 @@ function Contact() {
     <div className="max-w-xl mx-auto mt-10 p-6 bg-white rounded shadow">
       <h2 className="text-2xl font-bold mb-2">{t("contact.title")}</h2>
       <p className="mb-6 text-sm text-slate-600">
-        Fernando Davila, ing. — OIQ 5037615
+        Fernando Davila, P.Eng. — OIQ 5037615
         <br />
         {t("contact.phoneLabel")}:{" "}
         <a

@@ -1,7 +1,7 @@
 {
   "about": {
     "title": "À propos de CiviSpec",
-    "intro": "Fernando Davila, ing. (OIQ 5037615), a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. La pratique offre un accès direct à l’ingénieur sur votre dossier — avec un focus sur le drainage, l’hydraulique et les eaux pluviales.",
+    "intro": "Fernando Davila, P.Eng. (OIQ 5037615), a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. La pratique offre un accès direct à l’ingénieur sur votre dossier — avec un focus sur le drainage, l’hydraulique et les eaux pluviales.",
     "capabilitiesTitle": "Axes de pratique",
     "capabilities": {
       "aqueduct": "Réseaux de drainage pluvial et concepts de desserte municipale / de site",
@@ -16,8 +16,7 @@
       "cta": {
         "primary": "Demander une consultation",
         "secondary": "Voir les services"
-      },
-      "license": "Fernando Davila, ing. — OIQ 5037615"
+      }
     },
     "proof": {
       "items": [
@@ -29,7 +28,7 @@
       ]
     },
     "services": {
-      "title": "En quoi je peux vous aider",
+      "title": "En quoi nous pouvons vous aider",
       "subtitle": "Accompagnement pratique — de la faisabilité jusqu’à la documentation de conception et le suivi en construction.",
       "items": [
         {
@@ -97,9 +96,9 @@
     },
     "credentials": {
       "title": "Compétences et qualifications",
-      "blurb": "Fernando Davila, ing., a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. L’objectif : une analyse fiable en drainage et hydraulique, et une documentation claire pour les décisions qui comptent.",
+      "blurb": "Fernando Davila, P.Eng., a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. L’objectif : une analyse fiable en drainage et hydraulique, et une documentation claire pour les décisions qui comptent.",
       "engineerLabel": "Permis",
-      "engineerValue": "Fernando Davila, ing. — OIQ 5037615",
+      "engineerValue": "Fernando Davila, P.Eng. — OIQ 5037615",
       "focusLabel": "Focus",
       "focusValue": "Ressources hydriques, drainage et hydraulique",
       "toolsLabel": "Outils",
