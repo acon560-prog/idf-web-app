@@ -11,7 +11,7 @@ function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 md:flex-row md:items-start md:justify-between md:px-8">
         <div>
           <p className="font-semibold text-slate-800">CiviSpec</p>
-          <p className="mt-1">Fernando Davila, ing. — OIQ 5037615</p>
+          <p className="mt-1">Fernando Davila, P.Eng. — OIQ 5037615</p>
           <p className="mt-1">
             <a
               href="tel:+14388247573"

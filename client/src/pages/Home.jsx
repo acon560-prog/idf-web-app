@@ -51,13 +51,6 @@ const Home = () => {
               {t("home.hero.cta.secondary")}
             </a>
           </div>
-          <p className="mt-8 text-sm text-slate-300">
-            {t("home.hero.license")}
-            {" · "}
-            <a href={PHONE_HREF} className="underline-offset-2 hover:underline">
-              {PHONE_DISPLAY}
-            </a>
-          </p>
         </div>
       </section>
 

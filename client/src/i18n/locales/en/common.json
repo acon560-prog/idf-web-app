@@ -1,7 +1,7 @@
 {
   "about": {
     "title": "About CiviSpec",
-    "intro": "Fernando Davila, eng. (OIQ 5037615), founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The practice offers direct access to the engineer on your file — with a focus on drainage, hydraulics, and stormwater.",
+    "intro": "Fernando Davila, P.Eng. (OIQ 5037615), founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The practice offers direct access to the engineer on your file — with a focus on drainage, hydraulics, and stormwater.",
     "capabilitiesTitle": "Practice focus",
     "capabilities": {
       "aqueduct": "Storm drainage networks and municipal / site servicing concepts",
@@ -16,8 +16,7 @@
       "cta": {
         "primary": "Request a consultation",
         "secondary": "View services"
-      },
-      "license": "Fernando Davila, eng. — OIQ 5037615"
+      }
     },
     "proof": {
       "items": [
@@ -29,7 +28,7 @@
       ]
     },
     "services": {
-      "title": "What I help you with",
+      "title": "What we can help you with",
       "subtitle": "Practical engineering support from early feasibility through design documentation and construction follow-up.",
       "items": [
         {
@@ -97,9 +96,9 @@
     },
     "credentials": {
       "title": "Credentials",
-      "blurb": "Fernando Davila, eng., founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The focus is dependable drainage and hydraulic analysis, with clear documentation for decisions that matter.",
+      "blurb": "Fernando Davila, P.Eng., founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The focus is dependable drainage and hydraulic analysis, with clear documentation for decisions that matter.",
       "engineerLabel": "Licence",
-      "engineerValue": "Fernando Davila, eng. — OIQ 5037615",
+      "engineerValue": "Fernando Davila, P.Eng. — OIQ 5037615",
       "focusLabel": "Focus",
       "focusValue": "Water resources, drainage, and hydraulics",
       "toolsLabel": "Tools",
