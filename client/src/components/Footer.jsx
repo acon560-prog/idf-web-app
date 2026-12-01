@@ -1,10 +1,47 @@
-import React from 'react';
+import React from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 function Footer() {
-    // return <div style={{ backgroundColor: 'blue', color: 'white' }}>FOOTER TEST</div>;
+  const { t } = useTranslation();
+  const year = new Date().getFullYear();
+
   return (
-    <footer className="bg-gray-100 text-center p-4 text-sm text-gray-600">
-      <p>&copy; {new Date().getFullYear()} CiviSpec. All rights reserved.</p>
+    <footer className="border-t border-slate-200 bg-slate-100 text-sm text-slate-600">
+      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 md:flex-row md:items-start md:justify-between md:px-8">
+        <div>
+          <p className="font-semibold text-slate-800">CiviSpec</p>
+          <p className="mt-1">Fernando Davila, ing. — OIQ 5037615</p>
+          <p className="mt-1">
+            <a
+              href="tel:+14388247573"
+              className="underline-offset-2 hover:underline"
+            >
+              438-824-7573
+            </a>
+          </p>
+          <p className="mt-3 text-xs text-slate-500">
+            © {year} CiviSpec. {t("footer.rights", { defaultValue: "All rights reserved." })}
+          </p>
+        </div>
+        <nav className="flex flex-wrap gap-x-5 gap-y-2">
+          <Link to="/services" className="hover:text-slate-900">
+            {t("nav.services")}
+          </Link>
+          <Link to="/about" className="hover:text-slate-900">
+            {t("nav.about")}
+          </Link>
+          <Link to="/contact" className="hover:text-slate-900">
+            {t("nav.contact")}
+          </Link>
+          <Link to="/tools" className="hover:text-slate-900">
+            {t("nav.tools")}
+          </Link>
+          <Link to="/disclaimer" className="hover:text-slate-900">
+            {t("nav.disclaimer")}
+          </Link>
+        </nav>
+      </div>
     </footer>
   );
 }

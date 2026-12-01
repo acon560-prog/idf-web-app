@@ -60,7 +60,18 @@ function Contact() {
 
   return (
     <div className="max-w-xl mx-auto mt-10 p-6 bg-white rounded shadow">
-      <h2 className="text-2xl font-bold mb-4">{t("contact.title")}</h2>
+      <h2 className="text-2xl font-bold mb-2">{t("contact.title")}</h2>
+      <p className="mb-6 text-sm text-slate-600">
+        Fernando Davila, ing. — OIQ 5037615
+        <br />
+        {t("contact.phoneLabel")}:{" "}
+        <a
+          href="tel:+14388247573"
+          className="font-medium text-sky-700 underline-offset-2 hover:underline"
+        >
+          {t("contact.phoneDisplay")}
+        </a>
+      </p>
       <form onSubmit={handleSubmit} className="space-y-4">
         {/* Honeypot field (hidden from real users) */}
         <input

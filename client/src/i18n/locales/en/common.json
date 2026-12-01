@@ -1,355 +1,399 @@
 {
   "about": {
-    "title": "About Us",
-    "intro": "With over 18 years of experience in civil engineering, we help each client plan and deliver practical, code-compliant and cost-effective infrastructure solutions.",
-    "capabilitiesTitle": "Our Service Capabilities",
+    "title": "About CiviSpec",
+    "intro": "Fernando Davila, eng. (OIQ 5037615), founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The practice offers direct access to the engineer on your file — with a focus on drainage, hydraulics, and stormwater.",
+    "capabilitiesTitle": "Practice focus",
     "capabilities": {
-      "aqueduct": "Integrated design for aqueduct, sewer, and storm drainage infrastructure",
-      "hydrology": "Hydrology and hydraulic engineering for road and urban development projects",
-      "grading": "Practical grading and site-servicing solutions focused on constructability"
+      "aqueduct": "Storm drainage networks and municipal / site servicing concepts",
+      "hydrology": "Hydrology and hydraulic engineering for roads, sites, and watercourse corridors",
+      "grading": "Practical grading and drainage solutions focused on constructability"
     }
   },
   "home": {
     "hero": {
-      "badge": "Rainfall Data Finder • Canada & U.S.",
-      "title": "Powerful rainfall insights for North American engineers and planners",
-      "subtitle": "Search Environment Canada stations and U.S. NOAA Atlas 14 points, access IDF curves, and share reports with your team in seconds. Built for civil engineers, hydrologists, and municipal planning departments.",
+      "title": "Civil engineering consulting, delivered directly.",
+      "subtitle": "Fifteen years of practice in drainage, hydraulics, and stormwater design — for municipalities, developers, and project teams who need clear, defensible engineering.",
       "cta": {
-        "dashboard": "Go to dashboard",
-        "login": "Log in",
-        "exploreFeatures": "Explore features"
+        "primary": "Request a consultation",
+        "secondary": "View services"
       },
-      "stats": {
-        "stationsLabel": "Stations covered",
-        "stationsValue": "7,000+ nationwide",
-        "idfLabel": "IDF datasets",
-        "idfValue": "695 curated records",
-        "responseLabel": "Response time",
-        "responseValue": "Under 2 seconds"
-      },
-      "preview": {
-        "label": "Live preview",
-        "title": "Mission, BC — 100 year return period peak intensity",
-        "subtitle": "Retrieve accurate IDF curves across Canada and the U.S. in just one click.",
-        "imageAlt": "Rainfall chart preview"
-      }
+      "license": "Fernando Davila, eng. — OIQ 5037615"
     },
-    "features": {
-      "title": "All the tools you need for rainfall design on one screen",
-      "subtitle": "Built for civil engineers, water resource specialists, hydrologists, and municipal planners who need quick, defensible design rainfall data.",
-      "items": {
-        "smartLookup": {
-          "title": "Smart Station Lookup",
-          "description": "Search Canadian stations and U.S. locations by municipality, postal code, or GPS coordinates."
+    "proof": {
+      "items": [
+        "15+ years of civil engineering practice",
+        "Drainage, hydraulics & water resources",
+        "Stormwater management & studies",
+        "Design notes, calculations & peer review",
+        "Québec & Ontario · FR / EN"
+      ]
+    },
+    "services": {
+      "title": "What I help you with",
+      "subtitle": "Practical engineering support from early feasibility through design documentation and construction follow-up.",
+      "items": [
+        {
+          "title": "Stormwater & drainage design",
+          "description": "Site drainage networks, ditches, catch basins, manholes, and servicing concepts for land development and municipal projects."
         },
-        "instantCurves": {
-          "title": "Instant IDF Curves",
-          "description": "Generate intensity-duration-frequency charts in both metric and imperial units, ready for design work."
+        {
+          "title": "Hydraulics & watercourses",
+          "description": "Culverts, retention, overflow, and creek corridor assessments — capacity checks, water levels, velocities, and erosion considerations."
         },
-       "shareable": {
-          "title": "Shareable Deliverables",
-          "description": "Export reports for plan submissions, consultant reviews, and GIS collaborators in a single click."
+        {
+          "title": "Stormwater management & studies",
+          "description": "SWM concepts, retention/detention sizing, and rainfall/IDF-based design support for approvals and design packages."
+        },
+        {
+          "title": "Calculations, memos & peer review",
+          "description": "Independent second opinions, calculation packages, and concise engineering memos your team can use with clients or municipalities."
+        },
+        {
+          "title": "Design tools & rainfall data",
+          "description": "Access to in-house IDF and rainfall tools to support consistent hydrologic design inputs."
         }
-      }
+      ]
+    },
+    "experience": {
+      "title": "Experience that transfers to your project",
+      "subtitle": "Selected types of work from 15+ years in practice. Client names omitted where confidentiality applies.",
+      "items": [
+        "Storm drainage network design and optimization for residential / commercial sites",
+        "Culvert and retention analysis for municipal watercourse corridors",
+        "Hydraulic capacity, overflow, and erosion-related design checks",
+        "Engineering calculation packages and design support for approvals"
+      ]
+    },
+    "process": {
+      "title": "A clear process",
+      "steps": [
+        {
+          "title": "Scope",
+          "description": "We define the problem, constraints, and deliverables."
+        },
+        {
+          "title": "Analyze",
+          "description": "Hydraulics, site conditions, and code/municipal criteria."
+        },
+        {
+          "title": "Deliver",
+          "description": "Calculations, drawing concepts, and a plain-language memo."
+        },
+        {
+          "title": "Support",
+          "description": "Questions during review, permitting, or construction as agreed."
+        }
+      ]
+    },
+    "why": {
+      "title": "Boutique by design",
+      "subtitle": "Large firms are built for volume. CiviSpec is built for direct access to the engineer doing the work — faster feedback, clearer assumptions, and documentation you can stand behind.",
+      "items": [
+        "Senior-level attention on every file",
+        "Transparent assumptions and methods",
+        "Bilingual communication (French / English)",
+        "Practical solutions matched to site reality, not template filler"
+      ]
+    },
+    "credentials": {
+      "title": "Credentials",
+      "blurb": "Fernando Davila, eng., founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The focus is dependable drainage and hydraulic analysis, with clear documentation for decisions that matter.",
+      "engineerLabel": "Licence",
+      "engineerValue": "Fernando Davila, eng. — OIQ 5037615",
+      "focusLabel": "Focus",
+      "focusValue": "Water resources, drainage, and hydraulics",
+      "toolsLabel": "Tools",
+      "toolsValue": "HEC-RAS, HY-8 / HDS-5 methods, SWMM concepts, engineering spreadsheets, CiviSpec IDF",
+      "phoneLabel": "Phone",
+      "toolsLink": "Open rainfall / IDF tools →"
     },
     "cta": {
-    "title": "Deliver rainfall data with confidence every time",
-    "subtitle": "Rainfall Data Finder aggregates trusted Canadian and U.S. rainfall datasets and gives your engineering team a single place to retrieve up-to-date IDF curves, station metadata, and ready-to-share reports.",
-    "launchViewer": "Launch the viewer",
-    "bookWalkthrough": "Book a walkthrough"
+      "title": "Have a drainage, hydraulics, or stormwater file to discuss?",
+      "subtitle": "Send the site context and what you need delivered. Scope, timeline, and fee are confirmed before any work starts.",
+      "primary": "Contact CiviSpec"
     },
     "pricing": {
-        "title": "Choose the plan that fits your team",
-        "subtitle": "Simple subscription tiers for individual consultants, engineering firms, and municipal departments. Cancel anytime.",
-        "buttons": {
-            "terms": "Terms",
-            "createAccount": "Create account",
-            "subscribe": "Subscribe",
-            "verifyTrial": "Verify card & start 7-day trial",
-            "openingVerification": "Opening verification…",
-            "openingCheckout": "Opening checkout…",
-            "close": "Close"
-        },
-        "labels": {
-            "popular": "Popular"
-        },
-        "cards": {
-            "trial": {
-            "name": "7-day trial",
-            "cadence": "refundable verification",
-            "description": "Verify your card with a refundable $1 charge, then start a 7-day trial. After trial, membership auto-renews at $30/month unless canceled before renewal.",
-            "termsTitle": "Trial terms",
-            "perks": {
+      "title": "Choose the plan that fits your team",
+      "subtitle": "Simple subscription tiers for individual consultants, engineering firms, and municipal departments. Cancel anytime.",
+      "buttons": {
+        "terms": "Terms",
+        "createAccount": "Create account",
+        "subscribe": "Subscribe",
+        "verifyTrial": "Verify card & start 7-day trial",
+        "openingVerification": "Opening verification…",
+        "openingCheckout": "Opening checkout…",
+        "close": "Close"
+      },
+      "labels": {
+        "popular": "Popular"
+      },
+      "cards": {
+        "trial": {
+          "name": "7-day trial",
+          "cadence": "refundable verification",
+          "description": "Verify your card with a refundable $1 charge, then start a 7-day trial. After trial, membership auto-renews at $30/month unless canceled before renewal.",
+          "termsTitle": "Trial terms",
+          "perks": {
             "cardRequired": "Card required",
             "refundAfterVerification": "Verification charge refunded",
             "autoRenew": "Auto-renews at $30/month after trial unless canceled",
             "oneTrialPerEmail": "One trial per email"
-            }
+          }
         },
         "consultantMonthly": {
-            "name": "Consultant Monthly",
-            "cadence": "per month",
-            "description": "Unlimited station lookups, IDF curves, and PDF exports.",
-            "perks": {
+          "name": "Consultant Monthly",
+          "cadence": "per month",
+          "description": "Unlimited station lookups, IDF curves, and PDF exports.",
+          "perks": {
             "stationAccess": "Unlimited rainfall station access",
             "exports": "Metric & imperial exports",
             "support": "Email support response < 24h"
-            }
+          }
         },
         "lifetime": {
-            "name": "Lifetime Membership (limited-time)",
-            "cadence": "one-time",
-            "description": "Lifetime access for the first 300 purchasers. Conditions apply.",
-            "termsTitle": "Lifetime terms",
-            "perks": {
+          "name": "Lifetime Membership (limited-time)",
+          "cadence": "one-time",
+          "description": "Lifetime access for the first 300 purchasers. Conditions apply.",
+          "termsTitle": "Lifetime terms",
+          "perks": {
             "oneTime": "One-time payment (no renewal)",
             "lifetimeOneAccount": "Lifetime access for 1 account",
             "first300": "Limited to first 300 purchasers"
-            }
-        }
-        },
-        "terms": {
-            "trial": {
-                "title": "Trial terms",
-                "body": "A valid credit/debit card is required to start the 7-day trial. A temporary $1 verification charge is applied and refunded after successful verification.\n\nBy starting the trial, you authorize automatic renewal to the Consultant Monthly plan at $30/month when the trial ends, unless canceled before renewal.\n\nTrial access is limited to one per email/account. We may decline or revoke trial access for suspected abuse or fraud."
-            },
-            "lifetime": {
-                "title": "Lifetime terms",
-                "body": "Lifetime membership is a one-time purchase that grants access to the Civispec application for one account, for as long as the service is offered.\n\nOffer is limited to the first 300 completed purchases and may be modified or ended at any time before purchase.\n\nMembership is non-transferable and intended for a single account/user. Access may be suspended for violations of our Terms of Service or suspected fraud. Taxes may apply. Refunds are subject to our refund policy."
-            }
-            },
-         "errors": {
-            "checkoutStart": "Unable to start checkout.",
-            "trialStart": "Unable to start trial checkout.",
-            "trialAlreadyUsed": "Trial already used for this account.",
-            "trialConsentRequired": "Please accept the trial auto-renew terms before continuing.",
-            "trialConfig": "Trial setup is temporarily unavailable. Please contact support."
-         }
-    ,
-        "trialConsent": {
-            "label": "I understand this 7-day trial will automatically renew at $30/month unless I cancel before renewal."
-        }
-    }
-    },
-    "idf": {
-      "export": {
-        "button": "Export",
-        "emptyHint": "Run a station search first",
-        "items": {
-          "csv": {
-            "label": "CSV",
-            "hint": "Spreadsheet and tabular analysis"
-          },
-          "geojson": {
-            "label": "GeoJSON (GIS)",
-            "hint": "For QGIS / ArcGIS collaborators"
-          },
-          "json": {
-            "label": "JSON (Advanced)",
-            "hint": "Raw structured data for automation"
-          },
-          "pdf": {
-          "label": "PDF Report",
-          "hint": "Best for sharing and submissions"
           }
         }
       },
-      "viewer": {
-        "title": "IDF Viewer",
-        "intro": "Enter a location to find the nearest weather station and its intensity-duration-frequency (IDF) curves."
-      },
-      "country": {
-        "label": "Country",
-        "options": {
-          "ca": "Canada",
-          "us": "United States"
+      "terms": {
+        "trial": {
+          "title": "Trial terms",
+          "body": "A valid credit/debit card is required to start the 7-day trial. A temporary $1 verification charge is applied and refunded after successful verification.\n\nBy starting the trial, you authorize automatic renewal to the Consultant Monthly plan at $30/month when the trial ends, unless canceled before renewal.\n\nTrial access is limited to one per email/account. We may decline or revoke trial access for suspected abuse or fraud."
         },
-        "checking": "Checking US provider status...",
-        "usComingSoon": "United States NOAA Atlas 14 provider is available.",
-        "usNeedsCoordinates": "Enter U.S. latitude/longitude or a U.S. location name to load NOAA Atlas 14 IDF values.",
-        "usNeedsInput": "Enter either a U.S. location name or valid latitude/longitude.",
-        "invalidCoordinates": "Please enter valid U.S. coordinates (latitude -90..90, longitude -180..180).",
-        "usFetchFailed": "NOAA request failed. Please try again in a moment.",
-        "usNoDataYet": "US provider is connected, but no curve data is available yet.",
-        "usDataReady": "US provider returned curve data.",
-        "usForm": {
-          "helper": "Use a U.S. place name or decimal coordinates (example: Columbia, SC or 33.8000, -81.0000).",
-          "dataTypeLabel": "Curve type",
-          "dataType": {
-            "intensity": "Intensity",
-            "depth": "Depth"
-          },
-          "seriesLabel": "Frequency series",
-          "series": {
-            "ams": "AMS",
-            "pds": "PDS"
-          },
-          "estimateLabel": "Confidence estimate",
-          "estimate": {
-            "mean": "Mean",
-            "upper": "Upper",
-            "lower": "Lower"
-          },
-          "placeLabel": "Location name (optional)",
-          "placePlaceholder": "e.g., Columbia, SC or ZIP code",
-          "placeHint": "Type and pick from the dropdown to auto-fill coordinates, or keep typing and we will geocode on load.",
-          "autofilled": "Coordinates auto-filled from selected place.",
-          "latitudeLabel": "Latitude",
-          "latitudePlaceholder": "e.g., 33.8000",
-          "longitudeLabel": "Longitude",
-          "longitudePlaceholder": "e.g., -81.0000",
-          "loadButton": "Load US IDF",
-          "loadingButton": "Loading US IDF...",
-          "units": {
-            "intensity": "in/h",
-            "depth": "in"
-          },
-          "unitsNote": "US curves are displayed in imperial units ({{units}}).",
-          "locationLabel": "Approximate location",
-          "usedCoordinates": "Coordinates used: {{lat}}, {{lon}}",
-          "verifyLink": "Verify with NOAA",
-          "modeSummary": "{{dataType}} • {{series}} • {{estimate}} ({{units}})"
+        "lifetime": {
+          "title": "Lifetime terms",
+          "body": "Lifetime membership is a one-time purchase that grants access to the Civispec application for one account, for as long as the service is offered.\n\nOffer is limited to the first 300 completed purchases and may be modified or ended at any time before purchase.\n\nMembership is non-transferable and intended for a single account/user. Access may be suspended for violations of our Terms of Service or suspected fraud. Taxes may apply. Refunds are subject to our refund policy."
         }
-      },
-      "authPrompt": {
-        "prefix": "Please",
-        "link": "log in",
-        "suffix": "to access IDF curves and tables."
-      },
-      "trial": {
-        "endsIn_one": "Your free trial ends in {{count}} day.",
-        "endsIn_other": "Your free trial ends in {{count}} days.",
-        "expired": "Your free trial has expired. Please upgrade to continue accessing IDF curves.",
-        "active": "Your free trial is active.",
-        "pendingVerification": "Verify your card to start your 7-day trial and access IDF curves.",
-        "verifyNow": "Verify card now",
-        "verifying": "Opening verification...",
-        "viewPricing": "Go to pricing",
-        "pendingConsentConfirm": "By continuing, you authorize a refundable $1 card verification and automatic renewal at $30/month after the 7-day trial unless canceled before renewal. Continue?",
-        "startFailed": "Unable to start trial verification. Please try again.",
-        "unverified": "Your subscription status could not be verified.",
-        "contactUpgrade": "Contact us to upgrade",
-        "emailSupport": "Email support"
-      },
-      "climate": {
-        "canadaToggleLabel": "Apply climate change (Canada, except Québec):",
-        "canadaToggleValue": "2050 + high emissions (SSP5-8.5)",
-        "canadaHint": "Uses IDF_CC factors when available for the selected station, otherwise the nearest station with factors.",
-        "qcToggleLabel": "Apply climate change (Québec):",
-        "qcToggleValue": "+18% uplift",
-        "qcHint": "Applied only to stations in QC.",
-        "appliedLabel": "Climate applied:",
-        "yes": "Yes",
-        "no": "No",
-        "models": "models",
-        "factor": "factor"
-      },
-      "fallback": {
-        "toggleLabelPrefix": "If the selected station has no",
-        "toggleLabelEmphasis": "5–30 min",
-        "toggleLabelSuffix": "data, use the nearest station for short durations",
-        "hint": "Some ECCC stations have missing sub-hour data; enabling this keeps your table/plot on the standard short-duration grid.",
-        "usingFrom": "Using short-duration IDF from",
-        "nearestStation": "nearest station"
-      },
-      "search": {
-        "locationLabel": "Location",
-        "locationPlaceholder": "e.g., Montreal, QC",
-        "searching": "Searching...",
-        "findStation": "Find Station",
-        "modeLabel": "Search mode",
-        "modeNearest": "Nearest by location",
-        "modeDirect": "Select station directly",
-        "direct": {
-          "provinceLabel": "Province",
-          "allProvinces": "All provinces",
-          "stationLabel": "Station name or ID",
-          "stationPlaceholder": "Type station name or station ID",
-          "selectedPrefix": "Selected:",
-          "loadButton": "Load Selected Station",
-          "loadingButton": "Loading..."
-        }
-      },
-      "station": {
-        "title": "Station Found",
-        "id": "ID:",
-        "name": "Name:",
-        "latitude": "Latitude:",
-        "longitude": "Longitude:",
-        "distance": "Distance:"
-      },
-      "chart": {
-        "title": "IDF Curves",
-        "durationAxis": "Duration (min)",
-        "intensityAxis": "Intensity (mm/h)",
-        "intensityAxisUs": "Intensity (in/h)",
-        "depthAxisUs": "Depth (in)",
-        "tooltipDuration": "Duration: {{value}}",
-        "returnPeriod": "{{period}} Year",
-        "legend": "{{period}}-Year",
-        "tableDuration": "Duration"
       },
       "errors": {
-        "googleApiMissing": "Google Maps API key is missing or invalid. Set REACT_APP_GOOGLE_PLACES_API_KEY in your environment or .env file.",
-        "selectValidLocation": "Please select a valid location from the dropdown.",
-        "nearestStationFailed": "Failed to find nearest station.",
-        "idfFetchFailed": "Failed to fetch IDF data.",
-        "noValidCurveData": "No valid IDF curve data could be found for this station. The data may be missing or malformed.",
-        "unexpectedServer": "Unexpected error while contacting the server.",
-        "selectStation": "Please select a station from the list."
+        "checkoutStart": "Unable to start checkout.",
+        "trialStart": "Unable to start trial checkout.",
+        "trialAlreadyUsed": "Trial already used for this account.",
+        "trialConsentRequired": "Please accept the trial auto-renew terms before continuing.",
+        "trialConfig": "Trial setup is temporarily unavailable. Please contact support."
       },
-      "pdf": {
-        "title": "IDF Report",
-        "stationId": "Station ID:",
-        "station": "Station:",
-        "generated": "Generated:",
-        "durationHeader": "Duration"
+      "trialConsent": {
+        "label": "I understand this 7-day trial will automatically renew at $30/month unless I cancel before renewal."
+      }
+    }
+  },
+  "idf": {
+    "export": {
+      "button": "Export",
+      "emptyHint": "Run a station search first",
+      "items": {
+        "csv": {
+          "label": "CSV",
+          "hint": "Spreadsheet and tabular analysis"
+        },
+        "geojson": {
+          "label": "GeoJSON (GIS)",
+          "hint": "For QGIS / ArcGIS collaborators"
+        },
+        "json": {
+          "label": "JSON (Advanced)",
+          "hint": "Raw structured data for automation"
+        },
+        "pdf": {
+          "label": "PDF Report",
+          "hint": "Best for sharing and submissions"
+        }
       }
     },
-    "services": {
+    "viewer": {
+      "title": "IDF Viewer",
+      "intro": "Enter a location to find the nearest weather station and its intensity-duration-frequency (IDF) curves."
+    },
+    "country": {
+      "label": "Country",
+      "options": {
+        "ca": "Canada",
+        "us": "United States"
+      },
+      "checking": "Checking US provider status...",
+      "usComingSoon": "United States NOAA Atlas 14 provider is available.",
+      "usNeedsCoordinates": "Enter U.S. latitude/longitude or a U.S. location name to load NOAA Atlas 14 IDF values.",
+      "usNeedsInput": "Enter either a U.S. location name or valid latitude/longitude.",
+      "invalidCoordinates": "Please enter valid U.S. coordinates (latitude -90..90, longitude -180..180).",
+      "usFetchFailed": "NOAA request failed. Please try again in a moment.",
+      "usNoDataYet": "US provider is connected, but no curve data is available yet.",
+      "usDataReady": "US provider returned curve data.",
+      "usForm": {
+        "helper": "Use a U.S. place name or decimal coordinates (example: Columbia, SC or 33.8000, -81.0000).",
+        "dataTypeLabel": "Curve type",
+        "dataType": {
+          "intensity": "Intensity",
+          "depth": "Depth"
+        },
+        "seriesLabel": "Frequency series",
+        "series": {
+          "ams": "AMS",
+          "pds": "PDS"
+        },
+        "estimateLabel": "Confidence estimate",
+        "estimate": {
+          "mean": "Mean",
+          "upper": "Upper",
+          "lower": "Lower"
+        },
+        "placeLabel": "Location name (optional)",
+        "placePlaceholder": "e.g., Columbia, SC or ZIP code",
+        "placeHint": "Type and pick from the dropdown to auto-fill coordinates, or keep typing and we will geocode on load.",
+        "autofilled": "Coordinates auto-filled from selected place.",
+        "latitudeLabel": "Latitude",
+        "latitudePlaceholder": "e.g., 33.8000",
+        "longitudeLabel": "Longitude",
+        "longitudePlaceholder": "e.g., -81.0000",
+        "loadButton": "Load US IDF",
+        "loadingButton": "Loading US IDF...",
+        "units": {
+          "intensity": "in/h",
+          "depth": "in"
+        },
+        "unitsNote": "US curves are displayed in imperial units ({{units}}).",
+        "locationLabel": "Approximate location",
+        "usedCoordinates": "Coordinates used: {{lat}}, {{lon}}",
+        "verifyLink": "Verify with NOAA",
+        "modeSummary": "{{dataType}} • {{series}} • {{estimate}} ({{units}})"
+      }
+    },
+    "authPrompt": {
+      "prefix": "Please",
+      "link": "log in",
+      "suffix": "to access IDF curves and tables."
+    },
+    "trial": {
+      "endsIn_one": "Your free trial ends in {{count}} day.",
+      "endsIn_other": "Your free trial ends in {{count}} days.",
+      "expired": "Your free trial has expired. Please upgrade to continue accessing IDF curves.",
+      "active": "Your free trial is active.",
+      "pendingVerification": "Verify your card to start your 7-day trial and access IDF curves.",
+      "verifyNow": "Verify card now",
+      "verifying": "Opening verification...",
+      "viewPricing": "Go to pricing",
+      "pendingConsentConfirm": "By continuing, you authorize a refundable $1 card verification and automatic renewal at $30/month after the 7-day trial unless canceled before renewal. Continue?",
+      "startFailed": "Unable to start trial verification. Please try again.",
+      "unverified": "Your subscription status could not be verified.",
+      "contactUpgrade": "Contact us to upgrade",
+      "emailSupport": "Email support"
+    },
+    "climate": {
+      "canadaToggleLabel": "Apply climate change (Canada, except Québec):",
+      "canadaToggleValue": "2050 + high emissions (SSP5-8.5)",
+      "canadaHint": "Uses IDF_CC factors when available for the selected station, otherwise the nearest station with factors.",
+      "qcToggleLabel": "Apply climate change (Québec):",
+      "qcToggleValue": "+18% uplift",
+      "qcHint": "Applied only to stations in QC.",
+      "appliedLabel": "Climate applied:",
+      "yes": "Yes",
+      "no": "No",
+      "models": "models",
+      "factor": "factor"
+    },
+    "fallback": {
+      "toggleLabelPrefix": "If the selected station has no",
+      "toggleLabelEmphasis": "5–30 min",
+      "toggleLabelSuffix": "data, use the nearest station for short durations",
+      "hint": "Some ECCC stations have missing sub-hour data; enabling this keeps your table/plot on the standard short-duration grid.",
+      "usingFrom": "Using short-duration IDF from",
+      "nearestStation": "nearest station"
+    },
+    "search": {
+      "locationLabel": "Location",
+      "locationPlaceholder": "e.g., Montreal, QC",
+      "searching": "Searching...",
+      "findStation": "Find Station",
+      "modeLabel": "Search mode",
+      "modeNearest": "Nearest by location",
+      "modeDirect": "Select station directly",
+      "direct": {
+        "provinceLabel": "Province",
+        "allProvinces": "All provinces",
+        "stationLabel": "Station name or ID",
+        "stationPlaceholder": "Type station name or station ID",
+        "selectedPrefix": "Selected:",
+        "loadButton": "Load Selected Station",
+        "loadingButton": "Loading..."
+      }
+    },
+    "station": {
+      "title": "Station Found",
+      "id": "ID:",
+      "name": "Name:",
+      "latitude": "Latitude:",
+      "longitude": "Longitude:",
+      "distance": "Distance:"
+    },
+    "chart": {
+      "title": "IDF Curves",
+      "durationAxis": "Duration (min)",
+      "intensityAxis": "Intensity (mm/h)",
+      "intensityAxisUs": "Intensity (in/h)",
+      "depthAxisUs": "Depth (in)",
+      "tooltipDuration": "Duration: {{value}}",
+      "returnPeriod": "{{period}} Year",
+      "legend": "{{period}}-Year",
+      "tableDuration": "Duration"
+    },
+    "errors": {
+      "googleApiMissing": "Google Maps API key is missing or invalid. Set REACT_APP_GOOGLE_PLACES_API_KEY in your environment or .env file.",
+      "selectValidLocation": "Please select a valid location from the dropdown.",
+      "nearestStationFailed": "Failed to find nearest station.",
+      "idfFetchFailed": "Failed to fetch IDF data.",
+      "noValidCurveData": "No valid IDF curve data could be found for this station. The data may be missing or malformed.",
+      "unexpectedServer": "Unexpected error while contacting the server.",
+      "selectStation": "Please select a station from the list."
+    },
+    "pdf": {
+      "title": "IDF Report",
+      "stationId": "Station ID:",
+      "station": "Station:",
+      "generated": "Generated:",
+      "durationHeader": "Duration"
+    }
+  },
+  "services": {
     "title": "Our Services",
-    "intro": "Practical, code-compliant civil and structural engineering for small projects, renovations, and site development. Clear drawings, constructible details, and responsive support through permitting and construction.",
-    "structural": {
-      "title": "Structural design",
-      "description": "Design of wood, steel, and reinforced concrete components for safe load paths and efficient framing. Typical deliverables include foundation sizing, beam and lintel design, connection detailing, and notes aligned with the applicable building code.",
-      "bullets": {
-        "memberSizing": "Member sizing and connection details",
-        "foundationChecks": "Foundation and retaining element checks",
-        "retrofit": "Repair / retrofit concepts for renovations"
-      }
-    },
+    "intro": "Practical civil engineering for drainage, hydraulics, and stormwater — clear calculations, constructible concepts, and responsive support through review and construction.",
     "permit": {
-      "title": "Permit drawings",
-      "description": "Permit-ready drawing sets that help reviewers quickly understand the scope and compliance approach. We focus on clean sheets, clear notes, and coordination between architectural intent and engineering details.",
-      "imageAlt": "Permit drawings example",
+      "title": "Design notes & calculation packages",
+      "description": "Concise engineering memos and calculation sets that help reviewers understand assumptions, methods, and recommendations.",
+      "imageAlt": "Engineering documentation example",
       "bullets": {
-        "notesDetails": "General notes, typical details, and schedules",
-        "coordination": "Coordination with site and grading drawings",
-        "revisions": "Revisions and responses during plan review"
+        "notesDetails": "Design notes, assumptions, and summary tables",
+        "coordination": "Coordination with site and drainage drawings",
+        "revisions": "Revisions and responses during municipal review"
       }
     },
     "grading": {
       "title": "Grading & drainage plans",
-      "description": "Site grading concepts focused on constructability, positive drainage, and sensible stormwater routing. Where needed, we can provide rational-method sizing checks and supporting documentation for approvals.",
+      "description": "Site grading and drainage concepts focused on constructability, positive drainage, and sensible stormwater routing. Rational-method and IDF-based checks available where needed.",
       "imageAlt": "Grading and drainage plan example",
       "bullets": {
         "spotElevations": "Spot elevations, slopes, swales, and flow arrows",
-        "catchBasins": "Catch basins / culverts / driveway drainage concepts",
+        "catchBasins": "Catch basins, culverts, and driveway drainage concepts",
         "erosionControl": "Erosion and sediment control notes (as applicable)"
       }
     },
     "sitePlanning": {
-      "title": "Site planning & analysis",
-      "description": "Early feasibility input to reduce redesign: layout constraints, drainage paths, grading implications, and practical construction sequencing considerations."
-  },
-  "cta": {
-    "title": "Have a project in mind?",
-    "description": "Tell us your project scope, location, and timeline. We can review your needs and suggest the right service package.",
-    "primary": "Contact us",
-    "secondary": "Email support"
+      "title": "Hydraulics & stormwater studies",
+      "description": "Culvert capacity, retention/detention, overflow, and corridor assessments — including water levels, velocities, and erosion considerations."
+    },
+    "cta": {
+      "title": "Have a project in mind?",
+      "description": "Tell us your project scope, location, and timeline. We can review your needs and suggest the right deliverable package.",
+      "primary": "Contact us",
+      "secondary": "Call 438-824-7573"
     }
   },
-    "contact": {
+  "contact": {
     "title": "Contact Us",
     "placeholders": {
       "name": "Your Name",
@@ -363,9 +407,11 @@
       "sent": "Message sent successfully!",
       "genericError": "Something went wrong. Try again.",
       "sendError": "Error sending message."
-    }
+    },
+    "phoneLabel": "Phone",
+    "phoneDisplay": "438-824-7573"
   },
-    "login": {
+  "login": {
     "title": "Sign in",
     "fields": {
       "identifier": "Email or username",
@@ -431,7 +477,7 @@
       "unexpected": "Unexpected error. Please try again."
     }
   },
-    "disclaimer": {
+  "disclaimer": {
     "title": "Disclaimer",
     "shortNotice": "This tool is for information and planning support. Always verify values against official sources and local requirements before design or construction decisions.",
     "acknowledgement": "I understand these results are informational only, may include uncertainty, and must be independently verified before use in design, permitting, construction, or safety-related decisions.",
@@ -479,10 +525,17 @@
     },
     "exportFooter": "Generated by CiviSpec for informational use only. Verify against official publications and local requirements before application."
   },
-    "nav": {
+  "nav": {
     "disclaimer": "Disclaimer",
     "normalDepth": "Tools",
-    "tools": "Tools"
+    "tools": "Tools",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "experience": "Experience",
+    "contact": "Contact",
+    "start": "IDF app",
+    "logout": "Log out"
   },
   "normalDepth": {
     "eyebrow": "Drainage tools · preview",
@@ -582,5 +635,8 @@
     "sketchDepth": "Figure depth y",
     "sketchAria": "Ditch cross-section sketch",
     "ditchNote": "x = horizontal run of one bank (z·y). OK when capacity at depth ≥ design Q."
+  },
+  "footer": {
+    "rights": "All rights reserved."
   }
 }
