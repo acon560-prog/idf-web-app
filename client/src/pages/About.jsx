@@ -18,7 +18,7 @@ function About() {
         </p>
       </div>
  
-      <div className="mt-8 max-w-2xl border-l-4 border-indigo-500 pl-6">
+      <div className="mt-8 max-w-2xl border-l-4 border-sky-500 pl-6">
         <section className="pb-5">
           <h3 className="text-xl font-semibold text-slate-900">{t("about.capabilitiesTitle")}</h3>
           <ul className="mt-3 list-disc space-y-1 pl-6 text-slate-700">

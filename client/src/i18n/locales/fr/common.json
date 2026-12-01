@@ -1,67 +1,121 @@
 {
   "about": {
-    "title": "À propos",
-    "intro": "Forts de plus de 18 ans d'expérience en génie civil, nous aidons chaque client à planifier et réaliser des solutions d'infrastructure pratiques, conformes aux normes et rentables.",
-    "capabilitiesTitle": "Nos capacités de service",
+    "title": "À propos de CiviSpec",
+    "intro": "Fernando Davila, ing. (OIQ 5037615), a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. La pratique offre un accès direct à l’ingénieur sur votre dossier — avec un focus sur le drainage, l’hydraulique et les eaux pluviales.",
+    "capabilitiesTitle": "Axes de pratique",
     "capabilities": {
-      "aqueduct": "Conception intégrée de réseaux d'aqueduc, d'égout et de drainage pluvial",
-      "hydrology": "Ingénierie hydrologique et hydraulique pour les projets routiers et de développement urbain",
-      "grading": "Solutions pratiques de nivellement et de viabilisation axées sur la constructibilité"
+      "aqueduct": "Réseaux de drainage pluvial et concepts de desserte municipale / de site",
+      "hydrology": "Hydrologie et hydraulique pour routes, sites et corridors de cours d’eau",
+      "grading": "Solutions pratiques de nivellement et de drainage axées sur la constructibilité"
     }
   },
   "home": {
     "hero": {
-      "badge": "Recherche de données pluviométriques • Canada et États-Unis",
-      "title": "Des données pluviométriques puissantes pour les ingénieurs et planificateurs nord-américains",
-      "subtitle": "Recherchez des stations d'Environnement Canada et des points NOAA Atlas 14 aux États-Unis, accédez aux courbes IDF et partagez des rapports avec votre équipe en quelques secondes. Conçu pour les ingénieurs civils, hydrologues et services municipaux de planification.",
+      "title": "Du génie-conseil civil, directement avec l’ingénieur.",
+      "subtitle": "Plus de 15 ans de pratique en drainage, hydraulique et gestion des eaux pluviales — pour les municipalités, promoteurs et équipes de projet qui ont besoin d’ingénierie claire et défendable.",
       "cta": {
-        "dashboard": "Aller au tableau de bord",
-        "login": "Se connecter",
-        "exploreFeatures": "Découvrir les fonctionnalités"
+        "primary": "Demander une consultation",
+        "secondary": "Voir les services"
       },
-      "stats": {
-        "stationsLabel": "Stations couvertes",
-        "stationsValue": "7 000+ à l'échelle nationale",
-        "idfLabel": "Jeux de données IDF",
-        "idfValue": "695 enregistrements sélectionnés",
-        "responseLabel": "Temps de réponse",
-        "responseValue": "Moins de 2 secondes"
-      },
-      "preview": {
-        "label": "Aperçu en direct",
-        "title": "Mission, B.-C. — intensité de pointe pour une période de retour de 100 ans",
-        "subtitle": "Obtenez des courbes IDF précises partout au Canada et aux États-Unis en un seul clic.",
-        "imageAlt": "Aperçu du graphique de pluie"
-      }
+      "license": "Fernando Davila, ing. — OIQ 5037615"
     },
-    "features": {
-      "title": "Tous les outils dont vous avez besoin pour la conception pluviométrique sur un seul écran",
-      "subtitle": "Conçu pour les ingénieurs civils, spécialistes des ressources en eau, hydrologues et planificateurs municipaux qui ont besoin de données pluviométriques rapides et défendables.",
-      "items": {
-        "smartLookup": {
-          "title": "Recherche intelligente de stations",
-          "description": "Recherchez des stations canadiennes et des emplacements aux États-Unis par municipalité, code postal ou coordonnées GPS."
+    "proof": {
+      "items": [
+        "15+ ans de pratique en génie civil",
+        "Drainage, hydraulique et ressources hydriques",
+        "Gestion des eaux pluviales et études",
+        "Notes de calcul, mémos et révision par les pairs",
+        "Québec et Ontario · FR / EN"
+      ]
+    },
+    "services": {
+      "title": "En quoi je peux vous aider",
+      "subtitle": "Accompagnement pratique — de la faisabilité jusqu’à la documentation de conception et le suivi en construction.",
+      "items": [
+        {
+          "title": "Conception de drainage et d’eaux pluviales",
+          "description": "Réseaux de drainage, fossés, puisards, regards et concepts de desserte pour projets résidentiels, commerciaux et municipaux."
         },
-        "instantCurves": {
-          "title": "Courbes IDF instantanées",
-          "description": "Générez des graphiques intensité-durée-fréquence en unités métriques et impériales, prêts pour la conception."
+        {
+          "title": "Hydraulique et cours d’eau",
+          "description": "Ponceaux, rétention, débordement et analyses de corridors — capacités, niveaux d’eau, vitesses et considérations d’érosion."
         },
-        "shareable": {
-          "title": "Livrables partageables",
-          "description": "Exportez des rapports pour les dépôts de plans, les revues de consultants et les collaborateurs SIG en un seul clic."
+        {
+          "title": "Gestion des eaux pluviales et études",
+          "description": "Concepts de GEP, dimensionnement de rétention/détention et appui à la conception basé sur les courbes IDF / pluie pour les dossiers d’approbation."
+        },
+        {
+          "title": "Calculs, mémos et révision indépendante",
+          "description": "Seconds avis, dossiers de calcul et mémos d’ingénierie concis, utilisables auprès de clients ou de municipalités."
+        },
+        {
+          "title": "Outils de conception et données de pluie",
+          "description": "Accès à des outils IDF / pluie internes pour des hypothèses hydrologiques cohérentes."
         }
-      }
+      ]
+    },
+    "experience": {
+      "title": "Une expérience transférable à votre projet",
+      "subtitle": "Types de mandats issus de plus de 15 ans de pratique. Noms de clients omis lorsque la confidentialité l’exige.",
+      "items": [
+        "Conception et optimisation de réseaux de drainage pluvial (sites résidentiels / commerciaux)",
+        "Analyse de ponceaux et de rétention en corridor de cours d’eau municipal",
+        "Vérifications de capacité hydraulique, débordement et érosion",
+        "Dossiers de calcul et appui technique aux approbations"
+      ]
+    },
+    "process": {
+      "title": "Une démarche claire",
+      "steps": [
+        {
+          "title": "Cadrage",
+          "description": "Problème, contraintes et livrables."
+        },
+        {
+          "title": "Analyse",
+          "description": "Hydraulique, conditions de site et critères municipaux / normatifs."
+        },
+        {
+          "title": "Livrables",
+          "description": "Calculs, concepts de plans et mémo en langage clair."
+        },
+        {
+          "title": "Soutien",
+          "description": "Questions en révision, permis ou construction, selon l’entente."
+        }
+      ]
+    },
+    "why": {
+      "title": "Boutique, volontairement",
+      "subtitle": "Les grandes firmes sont faites pour le volume. CiviSpec mise sur l’accès direct à l’ingénieur qui fait le travail — retours plus rapides, hypothèses plus claires, documentation dont vous pouvez répondre.",
+      "items": [
+        "Une attention de niveau senior sur chaque dossier",
+        "Des hypothèses et méthodes transparentes",
+        "Une communication bilingue (français / anglais)",
+        "Des solutions pratiques adaptées au site, pas des modèles génériques"
+      ]
+    },
+    "credentials": {
+      "title": "Compétences et qualifications",
+      "blurb": "Fernando Davila, ing., a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. L’objectif : une analyse fiable en drainage et hydraulique, et une documentation claire pour les décisions qui comptent.",
+      "engineerLabel": "Permis",
+      "engineerValue": "Fernando Davila, ing. — OIQ 5037615",
+      "focusLabel": "Focus",
+      "focusValue": "Ressources hydriques, drainage et hydraulique",
+      "toolsLabel": "Outils",
+      "toolsValue": "HEC-RAS, méthodes HY-8 / HDS-5, concepts SWMM, tableurs d’ingénierie, CiviSpec IDF",
+      "phoneLabel": "Téléphone",
+      "toolsLink": "Ouvrir les outils pluie / IDF →"
     },
     "cta": {
-        "title": "Fournissez des données pluviométriques avec confiance, à chaque fois",
-        "subtitle": "Rainfall Data Finder regroupe des jeux de données pluviométriques fiables du Canada et des États-Unis et offre à votre équipe d'ingénierie un point unique pour obtenir des courbes IDF à jour, les métadonnées des stations et des rapports prêts à partager.",
-        "launchViewer": "Lancer le visualiseur",
-        "bookWalkthrough": "Réserver une démonstration"
+      "title": "Un dossier de drainage, d’hydraulique ou d’eaux pluviales à discuter ?",
+      "subtitle": "Envoyez le contexte du site et le livrable souhaité. La portée, l’échéancier et les honoraires sont confirmés avant de commencer.",
+      "primary": "Contacter CiviSpec"
     },
     "pricing": {
-    "title": "Choisissez l'offre adaptée à votre équipe",
-    "subtitle": "Des forfaits simples pour les consultants, firmes d'ingénierie et services municipaux. Annulez en tout temps.",
-    "buttons": {
+      "title": "Choisissez l'offre adaptée à votre équipe",
+      "subtitle": "Des forfaits simples pour les consultants, firmes d'ingénierie et services municipaux. Annulez en tout temps.",
+      "buttons": {
         "terms": "Conditions",
         "createAccount": "Créer un compte",
         "subscribe": "S'abonner",
@@ -69,286 +123,276 @@
         "openingVerification": "Ouverture de la vérification…",
         "openingCheckout": "Ouverture du paiement…",
         "close": "Fermer"
-    },
-    "labels": {
+      },
+      "labels": {
         "popular": "Populaire"
-    },
-    "cards": {
+      },
+      "cards": {
         "trial": {
-            "name": "Essai de 7 jours",
-            "cadence": "vérification remboursable",
-            "description": "Vérifiez votre carte avec un débit remboursable de 1 $, puis démarrez un essai de 7 jours. Après l'essai, l'abonnement se renouvelle automatiquement à 30 $/mois sauf annulation avant le renouvellement.",
-            "termsTitle": "Conditions de l'essai",
-            "perks": {
+          "name": "Essai de 7 jours",
+          "cadence": "vérification remboursable",
+          "description": "Vérifiez votre carte avec un débit remboursable de 1 $, puis démarrez un essai de 7 jours. Après l'essai, l'abonnement se renouvelle automatiquement à 30 $/mois sauf annulation avant le renouvellement.",
+          "termsTitle": "Conditions de l'essai",
+          "perks": {
             "cardRequired": "Carte requise",
             "refundAfterVerification": "Débit de vérification remboursé",
             "autoRenew": "Renouvellement automatique à 30 $/mois après l'essai sauf annulation",
             "oneTrialPerEmail": "Un essai par courriel"
-            }
+          }
         },
         "consultantMonthly": {
-            "name": "Consultant mensuel",
-            "cadence": "par mois",
-            "description": "Accès illimité aux stations, courbes IDF et exports PDF.",
-            "perks": {
+          "name": "Consultant mensuel",
+          "cadence": "par mois",
+          "description": "Accès illimité aux stations, courbes IDF et exports PDF.",
+          "perks": {
             "stationAccess": "Accès illimité aux stations pluviométriques",
             "exports": "Exports métriques et impériaux",
             "support": "Réponse du support par courriel < 24 h"
-            }
+          }
         },
         "lifetime": {
-            "name": "Adhésion à vie (durée limitée)",
-            "cadence": "paiement unique",
-            "description": "Accès à vie pour les 300 premiers acheteurs. Conditions applicables.",
-            "termsTitle": "Conditions à vie",
-            "perks": {
+          "name": "Adhésion à vie (durée limitée)",
+          "cadence": "paiement unique",
+          "description": "Accès à vie pour les 300 premiers acheteurs. Conditions applicables.",
+          "termsTitle": "Conditions à vie",
+          "perks": {
             "oneTime": "Paiement unique (sans renouvellement)",
             "lifetimeOneAccount": "Accès à vie pour 1 compte",
             "first300": "Limité aux 300 premiers acheteurs"
-                }
-            }
-        },
-        "terms": {
-            "trial": {
-                "title": "Conditions de l'essai",
-                "body": "Une carte de crédit/débit valide est requise pour démarrer l'essai de 7 jours. Un débit temporaire de 1 $ est appliqué puis remboursé après vérification réussie.\n\nEn démarrant l'essai, vous autorisez le renouvellement automatique vers le forfait Consultant mensuel à 30 $/mois lorsque l'essai se termine, sauf annulation avant le renouvellement.\n\nL'accès d'essai est limité à un par courriel/compte. Nous pouvons refuser ou révoquer l'accès en cas d'abus ou de fraude suspectés."
-            },
-            "lifetime": {
-                "title": "Conditions à vie",
-                "body": "L'adhésion à vie est un achat unique qui accorde l'accès à l'application Civispec pour un compte, tant que le service est offert.\n\nL'offre est limitée aux 300 premiers achats complétés et peut être modifiée ou retirée à tout moment avant l'achat.\n\nL'adhésion est non transférable et destinée à un seul compte/utilisateur. L'accès peut être suspendu en cas de violation des Conditions d'utilisation ou de fraude suspectée. Des taxes peuvent s'appliquer. Les remboursements sont soumis à notre politique de remboursement."
-            }
-            },
-            "errors": {
-            "checkoutStart": "Impossible de démarrer le paiement.",
-            "trialStart": "Impossible de démarrer le paiement d'essai.",
-            "trialAlreadyUsed": "L’essai a déjà été utilisé pour ce compte.",
-            "trialConsentRequired": "Veuillez accepter les conditions de renouvellement automatique de l'essai avant de continuer.",
-            "trialConfig": "La configuration de l'essai est temporairement indisponible. Veuillez contacter le support."
-          }
-        ,
-          "trialConsent": {
-            "label": "Je comprends que cet essai de 7 jours se renouvellera automatiquement à 30 $/mois sauf annulation avant le renouvellement."
           }
         }
-    },
-    "idf": {
-  "export": {
-    "button": "Exporter",
-    "emptyHint": "Lancez d'abord une recherche de station",
-    "items": {
-      "csv": {
-        "label": "CSV",
-        "hint": "Analyse tabulaire / tableur"
       },
-      "geojson": {
-        "label": "GeoJSON (SIG)",
-        "hint": "Pour collaborateurs QGIS / ArcGIS"
+      "terms": {
+        "trial": {
+          "title": "Conditions de l'essai",
+          "body": "Une carte de crédit/débit valide est requise pour démarrer l'essai de 7 jours. Un débit temporaire de 1 $ est appliqué puis remboursé après vérification réussie.\n\nEn démarrant l'essai, vous autorisez le renouvellement automatique vers le forfait Consultant mensuel à 30 $/mois lorsque l'essai se termine, sauf annulation avant le renouvellement.\n\nL'accès d'essai est limité à un par courriel/compte. Nous pouvons refuser ou révoquer l'accès en cas d'abus ou de fraude suspectés."
+        },
+        "lifetime": {
+          "title": "Conditions à vie",
+          "body": "L'adhésion à vie est un achat unique qui accorde l'accès à l'application Civispec pour un compte, tant que le service est offert.\n\nL'offre est limitée aux 300 premiers achats complétés et peut être modifiée ou retirée à tout moment avant l'achat.\n\nL'adhésion est non transférable et destinée à un seul compte/utilisateur. L'accès peut être suspendu en cas de violation des Conditions d'utilisation ou de fraude suspectée. Des taxes peuvent s'appliquer. Les remboursements sont soumis à notre politique de remboursement."
+        }
       },
-      "json": {
-        "label": "JSON (Avancé)",
-        "hint": "Données brutes structurées pour l'automatisation"
+      "errors": {
+        "checkoutStart": "Impossible de démarrer le paiement.",
+        "trialStart": "Impossible de démarrer le paiement d'essai.",
+        "trialAlreadyUsed": "L’essai a déjà été utilisé pour ce compte.",
+        "trialConsentRequired": "Veuillez accepter les conditions de renouvellement automatique de l'essai avant de continuer.",
+        "trialConfig": "La configuration de l'essai est temporairement indisponible. Veuillez contacter le support."
       },
-      "pdf": {
-        "label": "Rapport PDF",
-        "hint": "Idéal pour le partage et les dépôts"
+      "trialConsent": {
+        "label": "Je comprends que cet essai de 7 jours se renouvellera automatiquement à 30 $/mois sauf annulation avant le renouvellement."
       }
     }
   },
-  "viewer": {
-    "title": "Visualiseur IDF",
-    "intro": "Entrez un lieu pour trouver la station météo la plus proche et ses courbes intensité-durée-fréquence (IDF)."
-  },
-  "country": {
-    "label": "Pays",
-    "options": {
-      "ca": "Canada",
-      "us": "États-Unis"
+  "idf": {
+    "export": {
+      "button": "Exporter",
+      "emptyHint": "Lancez d'abord une recherche de station",
+      "items": {
+        "csv": {
+          "label": "CSV",
+          "hint": "Analyse tabulaire / tableur"
+        },
+        "geojson": {
+          "label": "GeoJSON (SIG)",
+          "hint": "Pour collaborateurs QGIS / ArcGIS"
+        },
+        "json": {
+          "label": "JSON (Avancé)",
+          "hint": "Données brutes structurées pour l'automatisation"
+        },
+        "pdf": {
+          "label": "Rapport PDF",
+          "hint": "Idéal pour le partage et les dépôts"
+        }
+      }
     },
-    "checking": "Vérification du fournisseur US...",
-    "usComingSoon": "Le fournisseur NOAA Atlas 14 des États-Unis est disponible.",
-    "usNeedsCoordinates": "Entrez la latitude/longitude des États-Unis ou un nom de lieu américain pour charger les valeurs IDF NOAA Atlas 14.",
-    "usNeedsInput": "Entrez soit un nom de lieu américain, soit une latitude/longitude valide.",
-    "invalidCoordinates": "Veuillez entrer des coordonnées américaines valides (latitude -90..90, longitude -180..180).",
-    "usFetchFailed": "La requête NOAA a échoué. Veuillez réessayer dans un instant.",
-    "usNoDataYet": "Le fournisseur US est connecté, mais aucune donnée de courbe n'est disponible pour le moment.",
-    "usDataReady": "Le fournisseur US a renvoyé des données de courbe.",
-    "usForm": {
-      "helper": "Utilisez un nom de lieu américain ou des coordonnées décimales (exemple : Columbia, SC ou 33.8000, -81.0000).",
-      "dataTypeLabel": "Type de courbe",
-      "dataType": {
-        "intensity": "Intensité",
-        "depth": "Hauteur"
+    "viewer": {
+      "title": "Visualiseur IDF",
+      "intro": "Entrez un lieu pour trouver la station météo la plus proche et ses courbes intensité-durée-fréquence (IDF)."
+    },
+    "country": {
+      "label": "Pays",
+      "options": {
+        "ca": "Canada",
+        "us": "États-Unis"
       },
-      "seriesLabel": "Série de fréquence",
-      "series": {
-        "ams": "AMS",
-        "pds": "PDS"
-      },
-      "estimateLabel": "Estimation de confiance",
-      "estimate": {
-        "mean": "Moyenne",
-        "upper": "Supérieure",
-        "lower": "Inférieure"
-      },
-      "placeLabel": "Nom du lieu (optionnel)",
-      "placePlaceholder": "ex. : Columbia, SC ou code postal",
-      "placeHint": "Saisissez puis choisissez dans la liste pour remplir automatiquement les coordonnées, ou continuez à saisir et nous géocoderons au chargement.",
-      "autofilled": "Coordonnées remplies automatiquement à partir du lieu sélectionné.",
-      "latitudeLabel": "Latitude",
-      "latitudePlaceholder": "ex. : 33.8000",
-      "longitudeLabel": "Longitude",
-      "longitudePlaceholder": "ex. : -81.0000",
-      "loadButton": "Charger l'IDF US",
-      "loadingButton": "Chargement IDF US...",
-      "units": {
-        "intensity": "po/h",
-        "depth": "po"
-      },
-      "unitsNote": "Les courbes US sont affichées en unités impériales ({{units}}).",
-      "locationLabel": "Localisation approximative",
-      "usedCoordinates": "Coordonnées utilisées : {{lat}}, {{lon}}",
-      "verifyLink": "Vérifier avec NOAA",
-      "modeSummary": "{{dataType}} • {{series}} • {{estimate}} ({{units}})"
+      "checking": "Vérification du fournisseur US...",
+      "usComingSoon": "Le fournisseur NOAA Atlas 14 des États-Unis est disponible.",
+      "usNeedsCoordinates": "Entrez la latitude/longitude des États-Unis ou un nom de lieu américain pour charger les valeurs IDF NOAA Atlas 14.",
+      "usNeedsInput": "Entrez soit un nom de lieu américain, soit une latitude/longitude valide.",
+      "invalidCoordinates": "Veuillez entrer des coordonnées américaines valides (latitude -90..90, longitude -180..180).",
+      "usFetchFailed": "La requête NOAA a échoué. Veuillez réessayer dans un instant.",
+      "usNoDataYet": "Le fournisseur US est connecté, mais aucune donnée de courbe n'est disponible pour le moment.",
+      "usDataReady": "Le fournisseur US a renvoyé des données de courbe.",
+      "usForm": {
+        "helper": "Utilisez un nom de lieu américain ou des coordonnées décimales (exemple : Columbia, SC ou 33.8000, -81.0000).",
+        "dataTypeLabel": "Type de courbe",
+        "dataType": {
+          "intensity": "Intensité",
+          "depth": "Hauteur"
+        },
+        "seriesLabel": "Série de fréquence",
+        "series": {
+          "ams": "AMS",
+          "pds": "PDS"
+        },
+        "estimateLabel": "Estimation de confiance",
+        "estimate": {
+          "mean": "Moyenne",
+          "upper": "Supérieure",
+          "lower": "Inférieure"
+        },
+        "placeLabel": "Nom du lieu (optionnel)",
+        "placePlaceholder": "ex. : Columbia, SC ou code postal",
+        "placeHint": "Saisissez puis choisissez dans la liste pour remplir automatiquement les coordonnées, ou continuez à saisir et nous géocoderons au chargement.",
+        "autofilled": "Coordonnées remplies automatiquement à partir du lieu sélectionné.",
+        "latitudeLabel": "Latitude",
+        "latitudePlaceholder": "ex. : 33.8000",
+        "longitudeLabel": "Longitude",
+        "longitudePlaceholder": "ex. : -81.0000",
+        "loadButton": "Charger l'IDF US",
+        "loadingButton": "Chargement IDF US...",
+        "units": {
+          "intensity": "po/h",
+          "depth": "po"
+        },
+        "unitsNote": "Les courbes US sont affichées en unités impériales ({{units}}).",
+        "locationLabel": "Localisation approximative",
+        "usedCoordinates": "Coordonnées utilisées : {{lat}}, {{lon}}",
+        "verifyLink": "Vérifier avec NOAA",
+        "modeSummary": "{{dataType}} • {{series}} • {{estimate}} ({{units}})"
+      }
+    },
+    "authPrompt": {
+      "prefix": "Veuillez",
+      "link": "vous connecter",
+      "suffix": "pour accéder aux courbes et tableaux IDF."
+    },
+    "trial": {
+      "endsIn_one": "Votre essai gratuit se termine dans {{count}} jour.",
+      "endsIn_other": "Votre essai gratuit se termine dans {{count}} jours.",
+      "expired": "Votre essai gratuit a expiré. Veuillez passer à une offre payante pour continuer à accéder aux courbes IDF.",
+      "active": "Votre essai gratuit est actif.",
+      "pendingVerification": "Vérifiez votre carte pour démarrer l’essai de 7 jours et accéder aux courbes IDF.",
+      "verifyNow": "Vérifier la carte maintenant",
+      "verifying": "Ouverture de la vérification...",
+      "viewPricing": "Voir les forfaits",
+      "pendingConsentConfirm": "En continuant, vous autorisez un débit de vérification remboursable de 1 $ et un renouvellement automatique à 30 $/mois après l’essai de 7 jours sauf annulation avant le renouvellement. Continuer ?",
+      "startFailed": "Impossible de démarrer la vérification d’essai. Veuillez réessayer.",
+      "unverified": "Le statut de votre abonnement n'a pas pu être vérifié.",
+      "contactUpgrade": "Contactez-nous pour passer à une offre payante",
+      "emailSupport": "Contacter le support"
+    },
+    "climate": {
+      "canadaToggleLabel": "Appliquer le changement climatique (Canada, sauf Québec) :",
+      "canadaToggleValue": "2050 + fortes émissions (SSP5-8.5)",
+      "canadaHint": "Utilise les facteurs IDF_CC lorsqu'ils sont disponibles pour la station sélectionnée, sinon la station la plus proche ayant des facteurs.",
+      "qcToggleLabel": "Appliquer le changement climatique (Québec) :",
+      "qcToggleValue": "+18 %",
+      "qcHint": "Appliqué uniquement aux stations du QC.",
+      "appliedLabel": "Climat appliqué :",
+      "yes": "Oui",
+      "no": "Non",
+      "models": "modèles",
+      "factor": "facteur"
+    },
+    "fallback": {
+      "toggleLabelPrefix": "Si la station sélectionnée n'a pas de données",
+      "toggleLabelEmphasis": "5–30 min",
+      "toggleLabelSuffix": ", utiliser la station la plus proche pour les courtes durées",
+      "hint": "Certaines stations ECCC n'ont pas de données sous-horaires; activer cette option conserve la grille standard de courtes durées dans le tableau/graphique.",
+      "usingFrom": "Utilisation des IDF de courte durée de",
+      "nearestStation": "la station la plus proche"
+    },
+    "search": {
+      "locationLabel": "Lieu",
+      "locationPlaceholder": "ex. : Montréal, QC",
+      "searching": "Recherche...",
+      "findStation": "Trouver une station",
+      "modeLabel": "Mode de recherche",
+      "modeNearest": "Station la plus proche par lieu",
+      "modeDirect": "Sélectionner une station directement",
+      "direct": {
+        "provinceLabel": "Province",
+        "allProvinces": "Toutes les provinces",
+        "stationLabel": "Nom de station ou ID",
+        "stationPlaceholder": "Tapez le nom de station ou l'ID",
+        "selectedPrefix": "Sélectionnée :",
+        "loadButton": "Charger la station sélectionnée",
+        "loadingButton": "Chargement..."
+      }
+    },
+    "station": {
+      "title": "Station trouvée",
+      "id": "ID :",
+      "name": "Nom :",
+      "latitude": "Latitude :",
+      "longitude": "Longitude :",
+      "distance": "Distance :"
+    },
+    "chart": {
+      "title": "Courbes IDF",
+      "durationAxis": "Durée (min)",
+      "intensityAxis": "Intensité (mm/h)",
+      "intensityAxisUs": "Intensité (po/h)",
+      "depthAxisUs": "Hauteur (po)",
+      "tooltipDuration": "Durée : {{value}}",
+      "returnPeriod": "{{period}} ans",
+      "legend": "{{period}} ans",
+      "tableDuration": "Durée"
+    },
+    "errors": {
+      "googleApiMissing": "La clé API Google Maps est absente ou invalide. Définissez REACT_APP_GOOGLE_PLACES_API_KEY dans votre environnement ou votre fichier .env.",
+      "selectValidLocation": "Veuillez sélectionner un lieu valide dans la liste déroulante.",
+      "nearestStationFailed": "Impossible de trouver la station la plus proche.",
+      "idfFetchFailed": "Impossible de récupérer les données IDF.",
+      "noValidCurveData": "Aucune donnée de courbe IDF valide n'a été trouvée pour cette station. Les données peuvent être absentes ou mal formatées.",
+      "unexpectedServer": "Erreur inattendue lors de la communication avec le serveur.",
+      "selectStation": "Veuillez sélectionner une station dans la liste."
+    },
+    "pdf": {
+      "title": "Rapport IDF",
+      "stationId": "ID station :",
+      "station": "Station :",
+      "generated": "Généré le :",
+      "durationHeader": "Durée"
     }
   },
-  "authPrompt": {
-    "prefix": "Veuillez",
-    "link": "vous connecter",
-    "suffix": "pour accéder aux courbes et tableaux IDF."
-  },
-  "trial": {
-    "endsIn_one": "Votre essai gratuit se termine dans {{count}} jour.",
-    "endsIn_other": "Votre essai gratuit se termine dans {{count}} jours.",
-    "expired": "Votre essai gratuit a expiré. Veuillez passer à une offre payante pour continuer à accéder aux courbes IDF.",
-    "active": "Votre essai gratuit est actif.",
-    "pendingVerification": "Vérifiez votre carte pour démarrer l’essai de 7 jours et accéder aux courbes IDF.",
-    "verifyNow": "Vérifier la carte maintenant",
-    "verifying": "Ouverture de la vérification...",
-    "viewPricing": "Voir les forfaits",
-    "pendingConsentConfirm": "En continuant, vous autorisez un débit de vérification remboursable de 1 $ et un renouvellement automatique à 30 $/mois après l’essai de 7 jours sauf annulation avant le renouvellement. Continuer ?",
-    "startFailed": "Impossible de démarrer la vérification d’essai. Veuillez réessayer.",
-    "unverified": "Le statut de votre abonnement n'a pas pu être vérifié.",
-    "contactUpgrade": "Contactez-nous pour passer à une offre payante",
-    "emailSupport": "Contacter le support"
-  },
-  "climate": {
-    "canadaToggleLabel": "Appliquer le changement climatique (Canada, sauf Québec) :",
-    "canadaToggleValue": "2050 + fortes émissions (SSP5-8.5)",
-    "canadaHint": "Utilise les facteurs IDF_CC lorsqu'ils sont disponibles pour la station sélectionnée, sinon la station la plus proche ayant des facteurs.",
-    "qcToggleLabel": "Appliquer le changement climatique (Québec) :",
-    "qcToggleValue": "+18 %",
-    "qcHint": "Appliqué uniquement aux stations du QC.",
-    "appliedLabel": "Climat appliqué :",
-    "yes": "Oui",
-    "no": "Non",
-    "models": "modèles",
-    "factor": "facteur"
-  },
-  "fallback": {
-    "toggleLabelPrefix": "Si la station sélectionnée n'a pas de données",
-    "toggleLabelEmphasis": "5–30 min",
-    "toggleLabelSuffix": ", utiliser la station la plus proche pour les courtes durées",
-    "hint": "Certaines stations ECCC n'ont pas de données sous-horaires; activer cette option conserve la grille standard de courtes durées dans le tableau/graphique.",
-    "usingFrom": "Utilisation des IDF de courte durée de",
-    "nearestStation": "la station la plus proche"
-  },
-  "search": {
-  "locationLabel": "Lieu",
-  "locationPlaceholder": "ex. : Montréal, QC",
-  "searching": "Recherche...",
-  "findStation": "Trouver une station",
-  "modeLabel": "Mode de recherche",
-  "modeNearest": "Station la plus proche par lieu",
-  "modeDirect": "Sélectionner une station directement",
-  "direct": {
-    "provinceLabel": "Province",
-    "allProvinces": "Toutes les provinces",
-    "stationLabel": "Nom de station ou ID",
-    "stationPlaceholder": "Tapez le nom de station ou l'ID",
-    "selectedPrefix": "Sélectionnée :",
-    "loadButton": "Charger la station sélectionnée",
-    "loadingButton": "Chargement..."
-  }
-  },
-  "station": {
-    "title": "Station trouvée",
-    "id": "ID :",
-    "name": "Nom :",
-    "latitude": "Latitude :",
-    "longitude": "Longitude :",
-    "distance": "Distance :"
-  },
-  "chart": {
-    "title": "Courbes IDF",
-    "durationAxis": "Durée (min)",
-    "intensityAxis": "Intensité (mm/h)",
-    "intensityAxisUs": "Intensité (po/h)",
-    "depthAxisUs": "Hauteur (po)",
-    "tooltipDuration": "Durée : {{value}}",
-    "returnPeriod": "{{period}} ans",
-    "legend": "{{period}} ans",
-    "tableDuration": "Durée"
-  },
-  "errors": {
-    "googleApiMissing": "La clé API Google Maps est absente ou invalide. Définissez REACT_APP_GOOGLE_PLACES_API_KEY dans votre environnement ou votre fichier .env.",
-    "selectValidLocation": "Veuillez sélectionner un lieu valide dans la liste déroulante.",
-    "nearestStationFailed": "Impossible de trouver la station la plus proche.",
-    "idfFetchFailed": "Impossible de récupérer les données IDF.",
-    "noValidCurveData": "Aucune donnée de courbe IDF valide n'a été trouvée pour cette station. Les données peuvent être absentes ou mal formatées.",
-    "unexpectedServer": "Erreur inattendue lors de la communication avec le serveur.",
-    "selectStation": "Veuillez sélectionner une station dans la liste."
-  },
-  "pdf": {
-    "title": "Rapport IDF",
-    "stationId": "ID station :",
-    "station": "Station :",
-    "generated": "Généré le :",
-    "durationHeader": "Durée"
-  }
-},
   "services": {
-  "title": "Nos services",
-  "intro": "Ingénierie civile et structurale pratique et conforme aux codes pour les petits projets, les rénovations et l’aménagement de sites. Dessins clairs, détails constructibles et accompagnement réactif pendant les étapes de permis et de construction.",
-  "structural": {
-    "title": "Conception structurale",
-    "description": "Conception d’éléments en bois, en acier et en béton armé pour assurer des chemins de charge sécuritaires et un système structural efficace. Les livrables typiques incluent le dimensionnement des fondations, la conception des poutres et des linteaux, les détails de connexions et des notes conformes au code du bâtiment applicable.",
-    "bullets": {
-      "memberSizing": "Dimensionnement des éléments et détails de connexions",
-      "foundationChecks": "Vérifications des fondations et des ouvrages de soutènement",
-      "retrofit": "Concepts de réparation / renforcement pour les rénovations"
+    "title": "Nos services",
+    "intro": "Génie civil pratique pour le drainage, l’hydraulique et les eaux pluviales — calculs clairs, concepts constructibles et soutien réactif en révision et en construction.",
+    "permit": {
+      "title": "Notes de conception et dossiers de calcul",
+      "description": "Mémos d’ingénierie concis et dossiers de calcul qui aident les réviseurs à comprendre les hypothèses, méthodes et recommandations.",
+      "imageAlt": "Exemple de documentation d’ingénierie",
+      "bullets": {
+        "notesDetails": "Notes de conception, hypothèses et tableaux sommaires",
+        "coordination": "Coordination avec les plans de site et de drainage",
+        "revisions": "Révisions et réponses durant l’examen municipal"
+      }
+    },
+    "grading": {
+      "title": "Plans de nivellement et de drainage",
+      "description": "Concepts de nivellement et de drainage axés sur la constructibilité, le drainage positif et un cheminement pluvial cohérent. Vérifications méthode rationnelle / IDF disponibles au besoin.",
+      "imageAlt": "Exemple de plan de nivellement et de drainage",
+      "bullets": {
+        "spotElevations": "Cotes ponctuelles, pentes, fossés et flèches d’écoulement",
+        "catchBasins": "Concepts de puisards, ponceaux et drainage d’entrées",
+        "erosionControl": "Notes de contrôle de l’érosion et des sédiments (selon le cas)"
+      }
+    },
+    "sitePlanning": {
+      "title": "Études hydrauliques et eaux pluviales",
+      "description": "Capacité de ponceaux, rétention/détention, débordement et analyses de corridors — niveaux d’eau, vitesses et considérations d’érosion."
+    },
+    "cta": {
+      "title": "Un projet en tête ?",
+      "description": "Indiquez la portée, le lieu et l’échéancier. Nous pouvons revoir vos besoins et proposer le bon ensemble de livrables.",
+      "primary": "Nous contacter",
+      "secondary": "Appeler le 438-824-7573"
     }
   },
-  "permit": {
-    "title": "Dessins de permis",
-    "description": "Jeux de plans prêts pour permis qui aident les réviseurs à comprendre rapidement la portée du projet et l’approche de conformité. Nous privilégions des plans épurés, des notes claires et une bonne coordination entre l’intention architecturale et les détails d’ingénierie.",
-    "imageAlt": "Exemple de dessins de permis",
-    "bullets": {
-      "notesDetails": "Notes générales, détails types et tableaux",
-      "coordination": "Coordination avec les plans de site et de nivellement",
-      "revisions": "Révisions et réponses pendant l’examen des plans"
-    }
-  },
-  "grading": {
-    "title": "Plans de nivellement et de drainage",
-    "description": "Concepts de nivellement axés sur la constructibilité, le drainage positif et une gestion logique des eaux pluviales. Au besoin, nous pouvons fournir des vérifications de dimensionnement selon la méthode rationnelle et la documentation d’appui pour les approbations.",
-    "imageAlt": "Exemple de plan de nivellement et de drainage",
-    "bullets": {
-      "spotElevations": "Cotes ponctuelles, pentes, noues et flèches d’écoulement",
-      "catchBasins": "Concepts de puisards / ponceaux / drainage d’entrées",
-      "erosionControl": "Notes de contrôle de l’érosion et des sédiments (au besoin)"
-    }
-  },
-  "sitePlanning": {
-    "title": "Planification et analyse de site",
-    "description": "Apport en faisabilité dès les premières étapes pour réduire les reprises : contraintes d’implantation, chemins de drainage, impacts de nivellement et considérations pratiques de séquencement de construction."
-  },
-  "cta": {
-    "title": "Vous avez un projet en tête ?",
-    "description": "Partagez la portée de votre projet, l’emplacement et l’échéancier. Nous pouvons analyser vos besoins et proposer la meilleure offre de services.",
-    "primary": "Contactez-nous",
-    "secondary": "Contacter le support"
-  }
-},
   "contact": {
     "title": "Contactez-nous",
     "placeholders": {
@@ -363,9 +407,11 @@
       "sent": "Message envoyé avec succès!",
       "genericError": "Un problème est survenu. Réessayez.",
       "sendError": "Erreur lors de l’envoi du message."
-    }
+    },
+    "phoneLabel": "Téléphone",
+    "phoneDisplay": "438-824-7573"
   },
-    "login": {
+  "login": {
     "title": "Se connecter",
     "fields": {
       "identifier": "Courriel ou nom d'utilisateur",
@@ -431,7 +477,7 @@
       "unexpected": "Erreur inattendue. Veuillez réessayer."
     }
   },
-    "disclaimer": {
+  "disclaimer": {
     "title": "Avis de non-responsabilité",
     "shortNotice": "Cet outil est fourni à des fins d'information et de planification. Vérifiez toujours les valeurs auprès des sources officielles et des exigences locales avant toute décision de conception ou de construction.",
     "acknowledgement": "Je comprends que ces résultats sont fournis à titre informatif seulement, qu'ils peuvent comporter des incertitudes, et qu'ils doivent être vérifiés indépendamment avant toute utilisation pour la conception, les permis, la construction ou des décisions liées à la sécurité.",
@@ -479,10 +525,17 @@
     },
     "exportFooter": "Généré par CiviSpec à titre informatif seulement. Vérifiez auprès des publications officielles et des exigences locales avant utilisation."
   },
-    "nav": {
-    "disclaimer": "Avertissement",
+  "nav": {
+    "disclaimer": "Avis",
     "normalDepth": "Outils",
-    "tools": "Outils"
+    "tools": "Outils",
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "experience": "Expérience",
+    "contact": "Contact",
+    "start": "App IDF",
+    "logout": "Déconnexion"
   },
   "normalDepth": {
     "eyebrow": "Outils drainage · aperçu",
@@ -582,5 +635,8 @@
     "sketchDepth": "Profondeur figure y",
     "sketchAria": "Croquis de section de fossé",
     "ditchNote": "x = projection horizontale d’un talus (z·y). OK si capacité à cette profondeur ≥ Q de calcul."
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
   }
 }
