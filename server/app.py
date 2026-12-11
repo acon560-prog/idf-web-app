@@ -88,6 +88,10 @@ FRONTEND_URL = (os.environ.get("FRONTEND_URL") or "http://localhost:3000").rstri
 STRIPE_TRIAL_VERIFICATION_AMOUNT_CENTS = int(os.environ.get("STRIPE_TRIAL_VERIFICATION_AMOUNT_CENTS") or "100")
 STRIPE_CURRENCY = (os.environ.get("STRIPE_CURRENCY") or "cad").lower().strip()
 LIFETIME_MEMBERSHIP_LIMIT = int(os.environ.get("LIFETIME_MEMBERSHIP_LIMIT") or "300")
+# Where Contact form notifications are delivered (not necessarily the SMTP From address).
+CONTACT_TO_EMAIL = (
+    (os.environ.get("CONTACT_TO_EMAIL") or "fernando.davila@civispec.com").strip().lower()
+)
 
 if STRIPE_SECRET_KEY:
     stripe.api_key = STRIPE_SECRET_KEY
@@ -637,21 +641,26 @@ def send_contact_email(name, email, message, send_copy=False):
         print("Email credentials not configured; skipping email dispatch.")
         return True
 
+    contact_to = CONTACT_TO_EMAIL or email_user
+
     # Normalize user-supplied fields before putting them in headers.
     safe_name = " ".join(str(name or "").splitlines()).strip()
     safe_email = " ".join(str(email or "").splitlines()).strip()
 
     msg_admin = EmailMessage()
-    msg_admin['Subject'] = 'New Contact Form Submission'
+    msg_admin['Subject'] = 'New Contact Form Submission — CiviSpec'
     msg_admin['From'] = email_user
-    msg_admin['To'] = email_user
+    msg_admin['To'] = contact_to
     if safe_email and '@' in safe_email:
         msg_admin['Reply-To'] = safe_email
     if safe_name or safe_email:
         msg_admin['X-Original-Sender'] = (
             f"{safe_name} <{safe_email}>" if safe_name and safe_email else safe_name or safe_email
         )
-    msg_admin.set_content(f"Name: {name}\nEmail: {email}\nMessage:\n{message}")
+    msg_admin.set_content(
+        f"Name: {name}\nEmail: {email}\nMessage:\n{message}\n\n"
+        f"— Sent from the CiviSpec contact form"
+    )
 
     try:
         with smtplib.SMTP_SSL('smtp.gmail.com', 465) as smtp:
@@ -664,8 +673,9 @@ def send_contact_email(name, email, message, send_copy=False):
                 msg_user['From'] = email_user
                 msg_user['To'] = email
                 msg_user.set_content(
-                    f"Hi {name},\n\nThanks for contacting us. Here's what you sent:\n\n"
-                    f"\"{message}\"\n\nWe'll get back to you soon.\n\n- Civispec Team"
+                    f"Hi {name},\n\nThanks for contacting CiviSpec. Here's what you sent:\n\n"
+                    f"\"{message}\"\n\nWe'll get back to you soon.\n\n"
+                    f"- CiviSpec\nFernando Davila, P.Eng.\n438-824-7573"
                 )
                 smtp.send_message(msg_user)
     except Exception as exc:
