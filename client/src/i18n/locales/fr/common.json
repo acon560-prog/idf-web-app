@@ -405,7 +405,8 @@
       "spamBlocked": "Spam détecté. Envoi bloqué.",
       "sent": "Message envoyé avec succès!",
       "genericError": "Un problème est survenu. Réessayez.",
-      "sendError": "Erreur lors de l’envoi du message."
+      "sendError": "Erreur lors de l’envoi du message.",
+      "savedButEmailFailed": "Message enregistré dans Admin, mais l’envoi courriel a échoué. Appelez si c’est urgent."
     },
     "phoneLabel": "Téléphone",
     "phoneDisplay": "438-824-7573"

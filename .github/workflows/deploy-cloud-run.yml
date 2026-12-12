@@ -59,6 +59,8 @@ jobs:
         env:
           FRONTEND_URL: ${{ secrets.FRONTEND_URL }}
           CONTACT_TO_EMAIL: ${{ secrets.CONTACT_TO_EMAIL }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
           # Flip to "false" (and set client SHOW_PRICING=true) to end feedback open-access.
           OPEN_ACCESS_MODE: "true"
         run: |
@@ -76,6 +78,12 @@ jobs:
           ENV_UPDATES="OPEN_ACCESS_MODE=${OPEN_ACCESS_MODE},CONTACT_TO_EMAIL=${CONTACT_TO_EMAIL:-fernando.davila@civispec.com}"
           if [ -n "$FRONTEND_URL" ]; then
             ENV_UPDATES="${ENV_UPDATES},FRONTEND_URL=${FRONTEND_URL}"
+          fi
+          # SMTP sender (Gmail). Required for Contact + password-reset emails.
+          if [ -n "$EMAIL_USER" ] && [ -n "$EMAIL_PASS" ]; then
+            ENV_UPDATES="${ENV_UPDATES},EMAIL_USER=${EMAIL_USER},EMAIL_PASS=${EMAIL_PASS}"
+          else
+            echo "::warning::EMAIL_USER/EMAIL_PASS GitHub secrets are missing; contact emails will not send until they are set."
           fi
           DEPLOY_ARGS+=(--update-env-vars "${ENV_UPDATES}")
           gcloud run deploy "${DEPLOY_ARGS[@]}" --quiet

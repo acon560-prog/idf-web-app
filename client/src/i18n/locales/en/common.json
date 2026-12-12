@@ -405,7 +405,8 @@
       "spamBlocked": "Spam detected. Submission blocked.",
       "sent": "Message sent successfully!",
       "genericError": "Something went wrong. Try again.",
-      "sendError": "Error sending message."
+      "sendError": "Error sending message.",
+      "savedButEmailFailed": "Message saved in Admin, but email notification failed. Please call if urgent."
     },
     "phoneLabel": "Phone",
     "phoneDisplay": "438-824-7573"

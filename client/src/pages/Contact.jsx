@@ -43,18 +43,32 @@ function Contact() {
       if (res.data.success) {
         setStatus(`✅ ${t("contact.status.sent")}`);
         setFormData({
-           name: "",
+          name: "",
+          email: "",
+          message: "",
+          sendCopy: false,
+          honeypot: "",
+        });
+      } else if (res.data.saved && !res.data.emailed) {
+        setStatus(
+          `⚠️ ${res.data.message || t("contact.status.savedButEmailFailed")}`
+        );
+        setFormData({
+          name: "",
           email: "",
           message: "",
           sendCopy: false,
           honeypot: "",
         });
       } else {
-        setStatus(`❌ ${t("contact.status.genericError")}`);
+        setStatus(
+          `❌ ${res.data.message || t("contact.status.genericError")}`
+        );
       }
     } catch (err) {
       console.error(err);
-      setStatus(`❌ ${t("contact.status.sendError")}`);
+      const apiMessage = err?.response?.data?.message;
+      setStatus(`❌ ${apiMessage || t("contact.status.sendError")}`);
     }
   };
 
@@ -133,7 +147,17 @@ function Contact() {
       </form>
 
       {status && (
-        <p className="mt-4 text-sm text-center text-green-600">{status}</p>
+        <p
+          className={`mt-4 text-sm text-center ${
+            status.startsWith("✅")
+              ? "text-green-600"
+              : status.startsWith("⚠️")
+                ? "text-amber-700"
+                : "text-red-600"
+          }`}
+        >
+          {status}
+        </p>
       )}
     </div>
   );

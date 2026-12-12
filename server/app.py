@@ -634,12 +634,26 @@ def log_submission_to_file(name, email, message):
         print(f"Failed to write submission log: {exc}")
 
 
+def email_credentials_configured() -> bool:
+    email_user = (os.environ.get('EMAIL_USER') or '').strip()
+    email_pass = (os.environ.get('EMAIL_PASS') or '').strip()
+    return bool(email_user and email_pass)
+
+
 def send_contact_email(name, email, message, send_copy=False):
-    email_user = os.environ.get('EMAIL_USER')
-    email_pass = os.environ.get('EMAIL_PASS')
+    """
+    Send contact notification to CONTACT_TO_EMAIL using Gmail SMTP.
+    Returns (ok: bool, error_code: str|None).
+    error_code is 'email_not_configured' or 'email_send_failed' on failure.
+    """
+    email_user = (os.environ.get('EMAIL_USER') or '').strip()
+    email_pass = (os.environ.get('EMAIL_PASS') or '').strip()
     if not email_user or not email_pass:
-        print("Email credentials not configured; skipping email dispatch.")
-        return True
+        print(
+            "EMAIL_USER/EMAIL_PASS not configured on server; "
+            "contact form cannot send email (Mongo save may still succeed)."
+        )
+        return False, 'email_not_configured'
 
     contact_to = CONTACT_TO_EMAIL or email_user
 
@@ -659,13 +673,14 @@ def send_contact_email(name, email, message, send_copy=False):
         )
     msg_admin.set_content(
         f"Name: {name}\nEmail: {email}\nMessage:\n{message}\n\n"
-        f"— Sent from the CiviSpec contact form"
+        f"— Sent from the CiviSpec contact form to {contact_to}"
     )
 
     try:
         with smtplib.SMTP_SSL('smtp.gmail.com', 465) as smtp:
             smtp.login(email_user, email_pass)
             smtp.send_message(msg_admin)
+            print(f"Contact notification emailed to {contact_to} (from {email_user})")
 
             if send_copy:
                 msg_user = EmailMessage()
@@ -679,10 +694,10 @@ def send_contact_email(name, email, message, send_copy=False):
                 )
                 smtp.send_message(msg_user)
     except Exception as exc:
-        print(f"Failed to send contact email: {exc}")
-        return False
+        print(f"Failed to send contact email to {contact_to}: {exc}")
+        return False, 'email_send_failed'
 
-    return True
+    return True, None
 
 for province_code in PROVINCES:
     # Construct file paths for each province.
@@ -1543,17 +1558,39 @@ def submit_contact():
         'date': datetime.utcnow(),
     }
 
+    saved = False
     try:
         submissions_collection.insert_one(submission_doc)
+        saved = True
     except Exception as exc:
         print(f"Failed to persist contact submission: {exc}")
 
-    email_ok = send_contact_email(name, email, message, send_copy=send_copy)
+    email_ok, email_error = send_contact_email(
+        name, email, message, send_copy=send_copy
+    )
 
-    if not email_ok:
-        return jsonify({'success': False, 'message': 'Submission saved, but email could not be sent.'}), 202
+    if email_ok:
+        return jsonify({'success': True, 'saved': saved, 'emailed': True})
 
-    return jsonify({'success': True})
+    if email_error == 'email_not_configured':
+        message_out = (
+            'Your message was saved, but email is not configured on the server '
+            '(missing EMAIL_USER/EMAIL_PASS). Please call or try again later.'
+        )
+    else:
+        message_out = (
+            'Your message was saved, but the notification email could not be sent. '
+            'Please call 438-824-7573 if urgent.'
+        )
+
+    # 202 = accepted/saved, but delivery incomplete — frontend should show this clearly.
+    return jsonify({
+        'success': False,
+        'saved': saved,
+        'emailed': False,
+        'code': email_error or 'email_send_failed',
+        'message': message_out,
+    }), 202
 
 
 @app.route('/api/contact', methods=['GET'])
