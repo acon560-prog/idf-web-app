@@ -594,8 +594,8 @@ def clear_password_reset_fields(user_id):
 
 
 def send_password_reset_email(to_email: str, reset_url: str, name: str = '') -> bool:
-    email_user = os.environ.get('EMAIL_USER')
-    email_pass = os.environ.get('EMAIL_PASS')
+    email_user = (os.environ.get('EMAIL_USER') or '').strip()
+    email_pass = (os.environ.get('EMAIL_PASS') or '').strip().replace(' ', '')
     if not email_user or not email_pass:
         print("Email credentials not configured; cannot send password reset email.")
         return False
@@ -644,10 +644,11 @@ def send_contact_email(name, email, message, send_copy=False):
     """
     Send contact notification to CONTACT_TO_EMAIL using Gmail SMTP.
     Returns (ok: bool, error_code: str|None).
-    error_code is 'email_not_configured' or 'email_send_failed' on failure.
+    error_code examples: email_not_configured, smtp_auth_failed, email_send_failed.
     """
     email_user = (os.environ.get('EMAIL_USER') or '').strip()
-    email_pass = (os.environ.get('EMAIL_PASS') or '').strip()
+    # Gmail app passwords are often copied with spaces; strip them for login.
+    email_pass = (os.environ.get('EMAIL_PASS') or '').strip().replace(' ', '')
     if not email_user or not email_pass:
         print(
             "EMAIL_USER/EMAIL_PASS not configured on server; "
@@ -656,6 +657,8 @@ def send_contact_email(name, email, message, send_copy=False):
         return False, 'email_not_configured'
 
     contact_to = CONTACT_TO_EMAIL or email_user
+    smtp_host = (os.environ.get('SMTP_HOST') or 'smtp.gmail.com').strip()
+    smtp_port = int(os.environ.get('SMTP_PORT') or '465')
 
     # Normalize user-supplied fields before putting them in headers.
     safe_name = " ".join(str(name or "").splitlines()).strip()
@@ -677,7 +680,7 @@ def send_contact_email(name, email, message, send_copy=False):
     )
 
     try:
-        with smtplib.SMTP_SSL('smtp.gmail.com', 465) as smtp:
+        with smtplib.SMTP_SSL(smtp_host, smtp_port) as smtp:
             smtp.login(email_user, email_pass)
             smtp.send_message(msg_admin)
             print(f"Contact notification emailed to {contact_to} (from {email_user})")
@@ -693,8 +696,15 @@ def send_contact_email(name, email, message, send_copy=False):
                     f"- CiviSpec\nFernando Davila, P.Eng.\n438-824-7573"
                 )
                 smtp.send_message(msg_user)
+    except smtplib.SMTPAuthenticationError as exc:
+        print(
+            f"SMTP auth failed for EMAIL_USER={email_user} via {smtp_host}: {exc}. "
+            "Use a Google account + App Password (not the normal password), "
+            "or a Google Workspace address that can use smtp.gmail.com."
+        )
+        return False, 'smtp_auth_failed'
     except Exception as exc:
-        print(f"Failed to send contact email to {contact_to}: {exc}")
+        print(f"Failed to send contact email to {contact_to} from {email_user}: {exc}")
         return False, 'email_send_failed'
 
     return True, None
@@ -1576,6 +1586,13 @@ def submit_contact():
         message_out = (
             'Your message was saved, but email is not configured on the server '
             '(missing EMAIL_USER/EMAIL_PASS). Please call or try again later.'
+        )
+    elif email_error == 'smtp_auth_failed':
+        message_out = (
+            'Your message was saved, but Gmail rejected the sender login. '
+            'EMAIL_USER must be a Google account with an App Password '
+            '(fernando.davila@civispec.com only works if it is Google Workspace). '
+            'Please call 438-824-7573 if urgent.'
         )
     else:
         message_out = (
