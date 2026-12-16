@@ -9,10 +9,20 @@ import { buildApiUrl } from "../utils/apiConfig";
 
 const AuthContext = createContext();
 
+function readStoredUser() {
+  try {
+    const raw = localStorage.getItem("user");
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed : null;
+  } catch {
+    localStorage.removeItem("user");
+    return null;
+  }
+}
+
 export function AuthProvider({ children }) {
-   const [user, setUser] = useState(
-    () => JSON.parse(localStorage.getItem("user")) || null,
-  );
+   const [user, setUser] = useState(readStoredUser);
   const [token, setToken] = useState(
     () => localStorage.getItem("accessToken") || null,
   );
