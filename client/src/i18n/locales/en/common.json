@@ -1,7 +1,7 @@
 {
   "about": {
     "title": "About CiviSpec",
-    "intro": "Fernando Davila, P.Eng. (OIQ 5037615), founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The practice offers direct access to the engineer on your file — with a focus on drainage, hydraulics, and stormwater.",
+    "intro": "Fernando Davila, P.Eng. (OIQ 5037615), founded CiviSpec after more than twenty years designing and reviewing civil engineering work. The practice offers direct access to the engineer on your file — with a focus on drainage, hydraulics, and stormwater.",
     "capabilitiesTitle": "Practice focus",
     "capabilities": {
       "aqueduct": "Storm drainage networks and municipal / site servicing concepts",
@@ -12,7 +12,7 @@
   "home": {
     "hero": {
       "title": "Civil engineering consulting, delivered directly.",
-      "subtitle": "Fifteen years of practice in drainage, hydraulics, and stormwater design — for municipalities, developers, and project teams who need clear, defensible engineering.",
+      "subtitle": "Twenty years of practice in drainage, hydraulics, and stormwater design — for municipalities, developers, and project teams who need clear, defensible engineering.",
       "cta": {
         "primary": "Request a consultation",
         "secondary": "View services"
@@ -20,7 +20,7 @@
     },
     "proof": {
       "items": [
-        "15+ years of civil engineering practice",
+        "20+ years of civil engineering practice",
         "Drainage, hydraulics & water resources",
         "Stormwater management & studies",
         "Design notes, calculations & peer review",
@@ -55,7 +55,7 @@
     },
     "experience": {
       "title": "Experience that transfers to your project",
-      "subtitle": "Selected types of work from 15+ years in practice. Client names omitted where confidentiality applies.",
+      "subtitle": "Selected types of work from 20+ years in practice.",
       "items": [
         "Storm drainage network design and optimization for residential / commercial sites",
         "Culvert and retention analysis for municipal watercourse corridors",
@@ -96,7 +96,7 @@
     },
     "credentials": {
       "title": "Credentials",
-      "blurb": "Fernando Davila, P.Eng., founded CiviSpec after more than fifteen years designing and reviewing civil engineering work. The focus is dependable drainage and hydraulic analysis, with clear documentation for decisions that matter.",
+      "blurb": "Fernando Davila, P.Eng., founded CiviSpec after more than twenty years designing and reviewing civil engineering work. The focus is dependable drainage and hydraulic analysis, with clear documentation for decisions that matter.",
       "engineerLabel": "Licence",
       "engineerValue": "Fernando Davila, P.Eng. — OIQ 5037615",
       "focusLabel": "Focus",

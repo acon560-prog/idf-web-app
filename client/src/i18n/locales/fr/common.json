@@ -1,7 +1,7 @@
 {
   "about": {
     "title": "À propos de CiviSpec",
-    "intro": "Fernando Davila, P.Eng. (OIQ 5037615), a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. La pratique offre un accès direct à l’ingénieur sur votre dossier — avec un focus sur le drainage, l’hydraulique et les eaux pluviales.",
+    "intro": "Fernando Davila, P.Eng. (OIQ 5037615), a fondé CiviSpec après plus de vingt ans à concevoir et réviser des travaux de génie civil. La pratique offre un accès direct à l’ingénieur sur votre dossier — avec un focus sur le drainage, l’hydraulique et les eaux pluviales.",
     "capabilitiesTitle": "Axes de pratique",
     "capabilities": {
       "aqueduct": "Réseaux de drainage pluvial et concepts de desserte municipale / de site",
@@ -12,7 +12,7 @@
   "home": {
     "hero": {
       "title": "Du génie-conseil civil, directement avec l’ingénieur.",
-      "subtitle": "Plus de 15 ans de pratique en drainage, hydraulique et gestion des eaux pluviales — pour les municipalités, promoteurs et équipes de projet qui ont besoin d’ingénierie claire et défendable.",
+      "subtitle": "Plus de 20 ans de pratique en drainage, hydraulique et gestion des eaux pluviales — pour les municipalités, promoteurs et équipes de projet qui ont besoin d’ingénierie claire et défendable.",
       "cta": {
         "primary": "Demander une consultation",
         "secondary": "Voir les services"
@@ -20,7 +20,7 @@
     },
     "proof": {
       "items": [
-        "15+ ans de pratique en génie civil",
+        "20+ ans de pratique en génie civil",
         "Drainage, hydraulique et ressources hydriques",
         "Gestion des eaux pluviales et études",
         "Notes de calcul, mémos et révision par les pairs",
@@ -55,7 +55,7 @@
     },
     "experience": {
       "title": "Une expérience transférable à votre projet",
-      "subtitle": "Types de mandats issus de plus de 15 ans de pratique. Noms de clients omis lorsque la confidentialité l’exige.",
+      "subtitle": "Types de mandats issus de plus de 20 ans de pratique.",
       "items": [
         "Conception et optimisation de réseaux de drainage pluvial (sites résidentiels / commerciaux)",
         "Analyse de ponceaux et de rétention en corridor de cours d’eau municipal",
@@ -96,7 +96,7 @@
     },
     "credentials": {
       "title": "Compétences et qualifications",
-      "blurb": "Fernando Davila, P.Eng., a fondé CiviSpec après plus de quinze ans à concevoir et réviser des travaux de génie civil. L’objectif : une analyse fiable en drainage et hydraulique, et une documentation claire pour les décisions qui comptent.",
+      "blurb": "Fernando Davila, P.Eng., a fondé CiviSpec après plus de vingt ans à concevoir et réviser des travaux de génie civil. L’objectif : une analyse fiable en drainage et hydraulique, et une documentation claire pour les décisions qui comptent.",
       "engineerLabel": "Permis",
       "engineerValue": "Fernando Davila, P.Eng. — OIQ 5037615",
       "focusLabel": "Focus",

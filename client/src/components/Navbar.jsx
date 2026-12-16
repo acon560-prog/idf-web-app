@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import LanguageToggle from "./LanguageToggle.jsx";
 import { useTranslation } from "react-i18next";
@@ -10,11 +10,19 @@ function Navbar() {
   const isAdmin = user?.role === "admin";
   const { t } = useTranslation();
   const location = useLocation();
+  const navigate = useNavigate();
 
   const closeMenu = () => setMenuOpen(false);
 
-  const experienceTo =
-    location.pathname === "/" ? { pathname: "/", hash: "experience" } : "/#experience";
+  const goToExperience = (event) => {
+    closeMenu();
+    if (location.pathname !== "/") return;
+    event.preventDefault();
+    document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
+    if (location.hash !== "#experience") {
+      navigate({ pathname: "/", hash: "#experience" });
+    }
+  };
 
   const linkClass = "hover:underline";
   const toolsClass = "hover:underline text-sky-300";
@@ -38,7 +46,7 @@ function Navbar() {
             </Link>
           </li>
           <li>
-            <Link to={experienceTo} className={linkClass}>
+            <Link to="/#experience" className={linkClass} onClick={goToExperience}>
               {t("nav.experience")}
             </Link>
           </li>
@@ -103,7 +111,7 @@ function Navbar() {
             </Link>
           </li>
           <li>
-            <Link to={experienceTo} onClick={closeMenu}>
+            <Link to="/#experience" onClick={goToExperience}>
               {t("nav.experience")}
             </Link>
           </li>
