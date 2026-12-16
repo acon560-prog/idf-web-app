@@ -22,7 +22,8 @@ function Navbar() {
   return (
     <nav className="bg-gray-800 text-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <Link to="/" className="text-xl font-bold tracking-tight">
+        <Link to="/" className="flex items-center gap-2 text-xl font-bold tracking-tight">
+          <img src="/civispec-logo.svg" alt="" className="h-10 w-auto" />
           CiviSpec
         </Link>
         <ul className="hidden items-center space-x-6 md:flex">
