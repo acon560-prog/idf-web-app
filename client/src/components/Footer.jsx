@@ -10,7 +10,10 @@ function Footer() {
     <footer className="border-t border-slate-200 bg-slate-100 text-sm text-slate-600">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 md:flex-row md:items-start md:justify-between md:px-8">
         <div>
-          <p className="font-semibold text-slate-800">CiviSpec</p>
+          <Link to="/" className="flex items-center gap-2 font-semibold text-slate-800">
+            <img src="/civispec-logo-dark.svg" alt="" className="h-9 w-auto" />
+            CiviSpec
+          </Link>
           <p className="mt-1">Fernando Davila, P.Eng. — OIQ 5037615</p>
           <p className="mt-1">
             <a

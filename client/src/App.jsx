@@ -29,6 +29,15 @@ function App() {
     lastTrackedPath.current = path;
     trackPageView(path);
   }, [location.pathname, location.search]);
+
+  useEffect(() => {
+    const id = location.hash.replace(/^#/, "");
+    if (!id) return;
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [location.pathname, location.hash]);
   return (
     <div className="flex flex-col min-h-screen">
       <Navbar />

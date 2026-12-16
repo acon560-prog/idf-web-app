@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import LanguageToggle from "./LanguageToggle.jsx";
 import { useTranslation } from "react-i18next";
@@ -10,11 +10,19 @@ function Navbar() {
   const isAdmin = user?.role === "admin";
   const { t } = useTranslation();
   const location = useLocation();
+  const navigate = useNavigate();
 
   const closeMenu = () => setMenuOpen(false);
 
-  const experienceTo =
-    location.pathname === "/" ? { pathname: "/", hash: "experience" } : "/#experience";
+  const goToExperience = (event) => {
+    closeMenu();
+    if (location.pathname !== "/") return;
+    event.preventDefault();
+    document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
+    if (location.hash !== "#experience") {
+      navigate({ pathname: "/", hash: "#experience" });
+    }
+  };
 
   const linkClass = "hover:underline";
   const toolsClass = "hover:underline text-sky-300";
@@ -22,7 +30,8 @@ function Navbar() {
   return (
     <nav className="bg-gray-800 text-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <Link to="/" className="text-xl font-bold tracking-tight">
+        <Link to="/" className="flex items-center gap-2 text-xl font-bold tracking-tight">
+          <img src="/civispec-logo.svg" alt="" className="h-10 w-auto" />
           CiviSpec
         </Link>
         <ul className="hidden items-center space-x-6 md:flex">
@@ -37,7 +46,7 @@ function Navbar() {
             </Link>
           </li>
           <li>
-            <Link to={experienceTo} className={linkClass}>
+            <Link to="/#experience" className={linkClass} onClick={goToExperience}>
               {t("nav.experience")}
             </Link>
           </li>
@@ -102,7 +111,7 @@ function Navbar() {
             </Link>
           </li>
           <li>
-            <Link to={experienceTo} onClick={closeMenu}>
+            <Link to="/#experience" onClick={goToExperience}>
               {t("nav.experience")}
             </Link>
           </li>
