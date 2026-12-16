@@ -53,13 +53,45 @@ CORS(
     resources={r"/api/*": {"origins": allowed_origins}},
     supports_credentials=True,
 )
+def _frontend_response(filename):
+    """Serve a built file without the frozen 1980 Last-Modified stamp.
+
+    Cloud Run gives every deployed file that same ancient mtime. Browsers
+    then treat the next deploy as unchanged, keep the old page, and request
+    a script that no longer exists. The screen stays blank until the cache
+    is cleared.
+    """
+    hashed = filename.startswith("static/")
+    response = send_from_directory(
+        app.static_folder,
+        filename,
+        conditional=False,
+        etag=False,
+        max_age=31536000 if hashed else 0,
+    )
+    response.headers.pop("Last-Modified", None)
+    if filename == "index.html":
+        response.headers["Cache-Control"] = "no-store, max-age=0"
+    elif hashed:
+        response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+    else:
+        response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
 @app.route('/', defaults={'path': ''})
 @app.route('/<path:path>')
 def serve_frontend(path):
-    file_path = os.path.join(app.static_folder, path)
-    if path and os.path.exists(file_path):
-        return send_from_directory(app.static_folder, path)
-    return send_from_directory(app.static_folder, 'index.html')
+    if path:
+        root = os.path.realpath(app.static_folder)
+        file_path = os.path.realpath(os.path.join(app.static_folder, path))
+        if file_path.startswith(root + os.sep) and os.path.isfile(file_path):
+            return _frontend_response(path)
+        # A missing script must not come back as the HTML page. Browsers
+        # would try to run that HTML and leave the screen blank.
+        if path.startswith("static/"):
+            return ("Not found", 404)
+    return _frontend_response("index.html")
 @app.errorhandler(404)
 def handle_not_found(_error):
     if request.path.startswith("/api"):
