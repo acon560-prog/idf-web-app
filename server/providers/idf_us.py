@@ -7,8 +7,11 @@ import copy
 import json
 import os
 import re
+import ssl
 import time
 from collections import OrderedDict
+from functools import lru_cache
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -43,6 +46,22 @@ NOAA_UNITS = (os.environ.get("NOAA_PFDS_UNITS") or "english").strip().lower()
 US_IDF_CACHE_TTL_SECONDS = float(os.environ.get("US_IDF_CACHE_TTL_SECONDS", "900"))
 US_IDF_CACHE_MAX_ENTRIES = int(os.environ.get("US_IDF_CACHE_MAX_ENTRIES", "256"))
 _US_IDF_RESPONSE_CACHE: "OrderedDict[str, Tuple[float, Dict[str, Any], int]]" = OrderedDict()
+# hdsc.nws.noaa.gov currently serves only its leaf certificate. Completing the
+# chain with this DigiCert intermediate keeps CERT_REQUIRED verification on.
+NOAA_TLS_INTERMEDIATE_CERT = (
+    Path(__file__).resolve().parent.parent / "certs" / "DigiCertGlobalG2TLSRSASHA2562020CA1.pem"
+)
+
+
+@lru_cache(maxsize=1)
+def _noaa_ssl_context() -> ssl.SSLContext:
+    if not NOAA_TLS_INTERMEDIATE_CERT.is_file():
+        raise FileNotFoundError(
+            f"Missing NOAA TLS intermediate certificate: {NOAA_TLS_INTERMEDIATE_CERT}"
+        )
+    context = ssl.create_default_context()
+    context.load_verify_locations(cafile=str(NOAA_TLS_INTERMEDIATE_CERT))
+    return context
 
 
 def _provider_units_label(data_type: str = DEFAULT_DATA_TYPE) -> str:
@@ -248,7 +267,7 @@ def _fetch_noaa_pfds_point(lat: float, lon: float, *, data_type: str, series: st
     )
     url = f"{NOAA_PFDS_CGI_URL}?{query}"
     request = Request(url, headers={"User-Agent": "civispec-us-idf/1.0"})
-    with urlopen(request, timeout=NOAA_TIMEOUT_SECONDS) as response:
+    with urlopen(request, timeout=NOAA_TIMEOUT_SECONDS, context=_noaa_ssl_context()) as response:
         body = response.read().decode("utf-8", errors="replace")
 
     result = _extract_js_assignment(body, "result")
